@@ -1,0 +1,242 @@
+[
+  {
+    "pre-convert": {
+      "id": 0,
+      "mixed": "電線 IV　5.5sq | ",
+      "quantity": 20
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.947449565
+        },
+        {
+          "master_id": 10002,
+          "product-name": "IV5.5緑",
+          "product-code": "IV55G",
+          "score": 0.947449565
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV5.5 赤・白・黒・青・緑",
+          "product-code": "IV55",
+          "score": 0.88402313
+        }
+      ],
+      "quantity": 20
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 1,
+      "mixed": "電線 IV　22sq | ",
+      "quantity": 6
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "IV22緑",
+          "product-code": "IV22G",
+          "score": 0.955970347
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 22 スケア(緑)",
+          "product-code": "IV22G",
+          "score": 0.955970347
+        },
+        {
+          "master_id": 10003,
+          "product-name": "IV2緑",
+          "product-code": "IV2G",
+          "score": 0.895685494
+        }
+      ],
+      "quantity": 6
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 2,
+      "mixed": "ｹｰﾌﾞﾙ CVT 14sq | ",
+      "quantity": 16
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600Vケーブル CVT14X3C",
+          "product-code": "CVT14",
+          "score": 0.711147785
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V CVT 14SQ",
+          "product-code": "CVT14",
+          "score": 0.711147785
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600Vケーブル CVT14X3C",
+          "product-code": "CVT14",
+          "score": 0.69315
+        }
+      ],
+      "quantity": 16
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 3,
+      "mixed": "ｹｰﾌﾞﾙ CVT 22sq | ",
+      "quantity": 24
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600Vケーブル CVT22X3C",
+          "product-code": "CVT22",
+          "score": 0.707497954
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V CVT 22SQ",
+          "product-code": "CVT22",
+          "score": 0.707497954
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600Vケーブル CVT22X3C",
+          "product-code": "CVT22",
+          "score": 0.696794093
+        }
+      ],
+      "quantity": 24
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 4,
+      "mixed": "ｹｰﾌﾞﾙ CVT 60sq | ",
+      "quantity": 10
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600Vケーブル CVT60×3C",
+          "product-code": "CVT60",
+          "score": 0.705063403
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V CVT 60SQ",
+          "product-code": "CVT60",
+          "score": 0.704820752
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600Vケーブル CVT60×3C",
+          "product-code": "CVT60",
+          "score": 0.686632216
+        }
+      ],
+      "quantity": 10
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 5,
+      "mixed": "ｹｰﾌﾞﾙ S-5C-FB | ",
+      "quantity": 16
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "同軸ケーブル S5C-FBグレー",
+          "product-code": "S5CFBGY",
+          "score": 0.669386804
+        },
+        {
+          "master_id": 10002,
+          "product-name": "同軸ケーブル S5C-FBグレー",
+          "product-code": "S5CFBGY.",
+          "score": 0.669386804
+        },
+        {
+          "master_id": 10003,
+          "product-name": "同軸ケーブル S5CーFB 灰",
+          "product-code": "S5CFB",
+          "score": 0.669386804
+        }
+      ],
+      "quantity": 16
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 6,
+      "mixed": "ｹｰﾌﾞﾙ Cat-6e | ",
+      "quantity": 16
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "CAT5E 4P UTP LB(TK)",
+          "product-code": "NETSTARC5ELBTK",
+          "score": 0.669319034
+        },
+        {
+          "master_id": 10002,
+          "product-name": "NSGDT 0.5X4P",
+          "product-code": "CAT6054P",
+          "score": 0.653598249
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ぐっとすCAT6情報モジュラ(埋込)",
+          "product-code": "NR3170",
+          "score": 0.637252688
+        }
+      ],
+      "quantity": 16
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 7,
+      "mixed": "ｹｰﾌﾞﾙ支持材 | ",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "自在バンド(最大370φ)",
+          "product-code": "IBT212",
+          "score": 0.507950127
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ステンレスチャンネル デーワンブロック",
+          "product-code": "SMKB5010",
+          "score": 0.503897488
+        },
+        {
+          "master_id": 10003,
+          "product-name": "MF管16用クリップ(エコノミー)",
+          "product-code": "MF16KE",
+          "score": 0.497414649
+        }
+      ],
+      "quantity": 1
+    }
+  }
+]

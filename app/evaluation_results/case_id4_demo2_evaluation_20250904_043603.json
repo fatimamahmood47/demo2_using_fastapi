@@ -1,0 +1,275 @@
+{
+  "evaluation_info": {
+    "demo2_output_file": "/home/aisl/okadahd-quotation-app-phase1-backen_fatima/data2/demo2_output.json",
+    "ground_truth_file": "",
+    "master_db_file": "/home/aisl/okadahd-quotation-app-phase1-backen_fatima/app/pinecone_export.csv",
+    "evaluation_timestamp": "2025-09-04T04:36:03.305336",
+    "total_conversions": 8,
+    "mode": "master_db"
+  },
+  "metrics": {
+    "hit_at_1": 0.8571,
+    "hit_at_10": 1.0,
+    "mrr": 0.9286,
+    "total_evaluated": 8,
+    "valid_evaluations": 7,
+    "successful_cases_hit10": 7,
+    "failed_cases_hit10": 0,
+    "missing_expected": 1
+  },
+  "analysis_summary": {
+    "success_rank_distribution": {
+      "rank_1": 6,
+      "rank_2": 1
+    },
+    "failure_breakdown": {
+      "not_found_in_candidates": 0,
+      "rank_beyond_10": 0,
+      "processing_errors": 1
+    },
+    "average_success_rank": 1.14,
+    "candidate_statistics": {
+      "min_candidates": 3,
+      "max_candidates": 3,
+      "avg_candidates": 3.0
+    }
+  },
+  "detailed_results": [
+    {
+      "external_name": "電線 IV　5.5sq",
+      "expected_code": "IV55G",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.947449565
+        },
+        {
+          "rank": 2,
+          "code": "IV55G",
+          "name": "IV5.5緑",
+          "score": 0.947449565
+        },
+        {
+          "rank": 3,
+          "code": "IV55",
+          "name": "600V IV5.5 赤・白・黒・青・緑",
+          "score": 0.88402313
+        }
+      ],
+      "conversion_id": 0
+    },
+    {
+      "external_name": "電線 IV　22sq",
+      "expected_code": "IV22G",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV22G",
+          "name": "IV22緑",
+          "score": 0.955970347
+        },
+        {
+          "rank": 2,
+          "code": "IV22G",
+          "name": "600V IV線 22 スケア(緑)",
+          "score": 0.955970347
+        },
+        {
+          "rank": 3,
+          "code": "IV2G",
+          "name": "IV2緑",
+          "score": 0.895685494
+        }
+      ],
+      "conversion_id": 1
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ CVT 14sq",
+      "expected_code": "CVT14",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "CVT14",
+          "name": "600Vケーブル CVT14X3C",
+          "score": 0.711147785
+        },
+        {
+          "rank": 2,
+          "code": "CVT14",
+          "name": "600V CVT 14SQ",
+          "score": 0.711147785
+        },
+        {
+          "rank": 3,
+          "code": "CVT14",
+          "name": "600Vケーブル CVT14X3C",
+          "score": 0.69315
+        }
+      ],
+      "conversion_id": 2
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ CVT 22sq",
+      "expected_code": "CVT22",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "CVT22",
+          "name": "600Vケーブル CVT22X3C",
+          "score": 0.707497954
+        },
+        {
+          "rank": 2,
+          "code": "CVT22",
+          "name": "600V CVT 22SQ",
+          "score": 0.707497954
+        },
+        {
+          "rank": 3,
+          "code": "CVT22",
+          "name": "600Vケーブル CVT22X3C",
+          "score": 0.696794093
+        }
+      ],
+      "conversion_id": 3
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ CVT 60sq",
+      "expected_code": "CVT60",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "CVT60",
+          "name": "600Vケーブル CVT60×3C",
+          "score": 0.705063403
+        },
+        {
+          "rank": 2,
+          "code": "CVT60",
+          "name": "600V CVT 60SQ",
+          "score": 0.704820752
+        },
+        {
+          "rank": 3,
+          "code": "CVT60",
+          "name": "600Vケーブル CVT60×3C",
+          "score": 0.686632216
+        }
+      ],
+      "conversion_id": 4
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ S-5C-FB",
+      "expected_code": "S5CFBGB",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "S5CFBGY",
+          "name": "同軸ケーブル S5C-FBグレー",
+          "score": 0.669386804
+        },
+        {
+          "rank": 2,
+          "code": "S5CFBGY.",
+          "name": "同軸ケーブル S5C-FBグレー",
+          "score": 0.669386804
+        },
+        {
+          "rank": 3,
+          "code": "S5CFB",
+          "name": "同軸ケーブル S5CーFB 灰",
+          "score": 0.669386804
+        }
+      ],
+      "conversion_id": 5
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ Cat-6e",
+      "expected_code": "CAT6054P",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "NETSTARC5ELBTK",
+          "name": "CAT5E 4P UTP LB(TK)",
+          "score": 0.669319034
+        },
+        {
+          "rank": 2,
+          "code": "CAT6054P",
+          "name": "NSGDT 0.5X4P",
+          "score": 0.653598249
+        },
+        {
+          "rank": 3,
+          "code": "NR3170",
+          "name": "ぐっとすCAT6情報モジュラ(埋込)",
+          "score": 0.637252688
+        }
+      ],
+      "conversion_id": 6
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ支持材",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 7
+    }
+  ]
+}

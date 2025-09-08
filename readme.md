@@ -393,4 +393,83 @@ to test out some data
             }
         ]
         }
+
     ```
+written by fatima 
+
+README – Demo2 Output Evaluator
+🎯 Purpose
+
+Evaluates Demo2 JSON output files against either:
+
+A master database CSV, or
+
+A ground truth CSV (legacy mode).
+
+Measures how accurately Demo2 maps external product names to internal product codes.
+
+⚡ Features
+
+Accuracy Metrics: Hit@1, Hit@10, and Mean Reciprocal Rank (MRR).
+
+Flexible Matching: Normalizes text (case, punctuation, full/half-width chars) for fair comparison.
+
+Code Hints: Extracts patterns (e.g., IV22SQ, S5CFB, CAT6E) from external names.
+
+Family Matching: Groups similar codes (e.g., S5CFBGY vs S5CFBBK) to allow tolerant matching.
+
+Detailed Reports: Saves results to JSON and failure cases to CSV.
+
+Console Summary: Prints clear evaluation metrics and analysis.
+
+📂 Input Files
+
+Demo2 JSON output
+
+Contains conversion results with candidate product codes.
+
+Master Database CSV (preferred)
+
+Must have:
+
+external_product_name
+
+internal_product_id
+
+Ground Truth CSV (optional, legacy)
+
+Must have:
+
+external_product_name
+
+expected_item_code
+
+📊 Output Files
+
+JSON report → detailed evaluation results.
+
+CSV report → failure analysis with top-3 candidates.
+
+Console summary → quick metrics overview.
+
+🛠️ How It Works
+
+Load Demo2 output + Master DB (or ground truth).
+
+Normalize product names/codes.
+
+Resolve the correct expected code for each external product.
+
+Compare against Demo2’s candidate list.
+
+Record rank, Hit@1, Hit@10, and MRR.
+
+Save results and failure cases for analysis.
+
+i am using these command when evaluating the accuracy of demo2 
+
+Usage
+
+Run with defaults (set in script):
+python evaluate_demo2.py
+

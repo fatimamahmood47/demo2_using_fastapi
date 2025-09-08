@@ -1,0 +1,3692 @@
+[
+  {
+    "pre-convert": {
+      "id": 0,
+      "mixed": "ﾈｼﾞﾅｼ電線管 EP19mm | EP19",
+      "quantity": 470
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき薄鋼電線管 C19",
+          "product-code": "DW119K",
+          "score": 0.814061105
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじなし電線管 E19",
+          "product-code": "DW819K",
+          "score": 0.79787451
+        },
+        {
+          "master_id": 10003,
+          "product-name": "E19 パイプ",
+          "product-code": "#EP19",
+          "score": 0.797836304
+        }
+      ],
+      "quantity": 470
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 1,
+      "mixed": "ﾈｼﾞﾅｼ電線管 EP25mm | EP25",
+      "quantity": 73
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき薄鋼電線管 C25",
+          "product-code": "DW125K",
+          "score": 0.823985
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじなし電線管 E25",
+          "product-code": "DW825K",
+          "score": 0.802542806
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ねじなし電線管 E25",
+          "product-code": "DW825K",
+          "score": 0.801029265
+        }
+      ],
+      "quantity": 73
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 2,
+      "mixed": "ﾈｼﾞﾅｼ電線管 EP31mm | EP31",
+      "quantity": 203
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき薄鋼電線管 C31",
+          "product-code": "DW131K",
+          "score": 0.8134498
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじなし電線管 E31",
+          "product-code": "DW831K",
+          "score": 0.802915156
+        },
+        {
+          "master_id": 10003,
+          "product-name": "E31 パイプ",
+          "product-code": "#EP31",
+          "score": 0.802915156
+        }
+      ],
+      "quantity": 203
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 3,
+      "mixed": "ﾈｼﾞﾅｼ電線管 EP39mm | EP39",
+      "quantity": 36
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじなし電線管 E39",
+          "product-code": "DW839K",
+          "score": 0.817248106
+        },
+        {
+          "master_id": 10002,
+          "product-name": "E39 パイプ",
+          "product-code": "#EP39",
+          "score": 0.817248106
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ねじなし電線管 E39",
+          "product-code": "DW839K",
+          "score": 0.817238331
+        }
+      ],
+      "quantity": 36
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 4,
+      "mixed": "ﾈｼﾞﾅｼ電線管 EP51mm | EP51",
+      "quantity": 60
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじなし電線管 E51",
+          "product-code": "DW851K",
+          "score": 0.812310696
+        },
+        {
+          "master_id": 10002,
+          "product-name": "E51 パイプ",
+          "product-code": "#EP51",
+          "score": 0.8098737
+        },
+        {
+          "master_id": 10003,
+          "product-name": "G54  パイプ  HDZ",
+          "product-code": "#GP54",
+          "score": 0.791819811
+        }
+      ],
+      "quantity": 60
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 5,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ16mm | GZ16",
+      "quantity": 168
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "G16  パイプ  HDZ",
+          "product-code": "#GP16",
+          "score": 0.880359828
+        },
+        {
+          "master_id": 10002,
+          "product-name": "G16  パイプ  HDZ",
+          "product-code": "#GP16",
+          "score": 0.878406882
+        },
+        {
+          "master_id": 10003,
+          "product-name": "16  溶融亜鉛めっき",
+          "product-code": "GP016",
+          "score": 0.851071596
+        }
+      ],
+      "quantity": 168
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 6,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ22mm | GZ22",
+      "quantity": 28
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき厚鋼電線管Z G22",
+          "product-code": "DWZ222K",
+          "score": 0.900595725
+        },
+        {
+          "master_id": 10002,
+          "product-name": "G22  パイプ  HDZ",
+          "product-code": "#GP22",
+          "score": 0.876551747
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ねじつき厚鋼電線管Z G82",
+          "product-code": "DWZ282K",
+          "score": 0.864617884
+        }
+      ],
+      "quantity": 28
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 7,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ28mm | GZ28",
+      "quantity": 27
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき厚鋼電線管Z G28",
+          "product-code": "DWZ228K",
+          "score": 0.912667632
+        },
+        {
+          "master_id": 10002,
+          "product-name": "G28  パイプ  HDZ",
+          "product-code": "#GP28",
+          "score": 0.887627661
+        },
+        {
+          "master_id": 10003,
+          "product-name": "G28  パイプ  HDZ",
+          "product-code": "#GP28",
+          "score": 0.882511795
+        }
+      ],
+      "quantity": 27
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 8,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP36mm | GP36",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき厚鋼電線管Z G36",
+          "product-code": "DWZ236K",
+          "score": 0.968004704
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじつき厚鋼電線管 G36",
+          "product-code": "DW236K",
+          "score": 0.926001847
+        },
+        {
+          "master_id": 10003,
+          "product-name": "G36  パイプ  HDZ",
+          "product-code": "#GP36",
+          "score": 0.925997496
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 9,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP42mm | GP42",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき厚鋼電線管 G42",
+          "product-code": "DW242K",
+          "score": 0.916685581
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじつき厚鋼電線管Z G42",
+          "product-code": "DWZ242K",
+          "score": 0.916685581
+        },
+        {
+          "master_id": 10003,
+          "product-name": "G42  パイプ  HDZ",
+          "product-code": "#GP42",
+          "score": 0.916592717
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 10,
+      "mixed": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP54mm | GP54",
+      "quantity": 88
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじつき厚鋼電線管Z G54",
+          "product-code": "DWZ254K",
+          "score": 0.968489647
+        },
+        {
+          "master_id": 10002,
+          "product-name": "G54  パイプ  HDZ",
+          "product-code": "#GP54",
+          "score": 0.916773498
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ねじつき厚鋼電線管 G54",
+          "product-code": "DW254K",
+          "score": 0.916075
+        }
+      ],
+      "quantity": 88
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 11,
+      "mixed": "ﾌﾟﾘｶﾁｭｰﾌﾞ 24mm | 24",
+      "quantity": 6
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "PF管 MFS-28(30m巻)*一重波",
+          "product-code": "MFS28",
+          "score": 0.475583076
+        },
+        {
+          "master_id": 10002,
+          "product-name": "HDZ28 ノーマルベンド",
+          "product-code": "NZ028",
+          "score": 0.471551687
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ノーマルベンドVE28(ベージュ)",
+          "product-code": "#N28J",
+          "score": 0.469875902
+        }
+      ],
+      "quantity": 6
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 12,
+      "mixed": "ﾌﾟﾘｶﾁｭｰﾌﾞ 30mm | 30",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "何でも継手30加工",
+          "product-code": "NT30K",
+          "score": 0.554184
+        },
+        {
+          "master_id": 10002,
+          "product-name": "エフレックスベルマウス30Φ",
+          "product-code": "FM30",
+          "score": 0.535846055
+        },
+        {
+          "master_id": 10003,
+          "product-name": "エフレックス本体FEP30Φ",
+          "product-code": "FP30",
+          "score": 0.53387785
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 13,
+      "mixed": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 17mm | 17",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "何でも継手30加工",
+          "product-code": "NT30K",
+          "score": 0.462757915
+        },
+        {
+          "master_id": 10002,
+          "product-name": "PF管 MFS-16(50m巻)*一重波",
+          "product-code": "MFS16",
+          "score": 0.462274849
+        },
+        {
+          "master_id": 10003,
+          "product-name": "コンビネーション防水カップ17-G16",
+          "product-code": "WUG17.",
+          "score": 0.461044699
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 14,
+      "mixed": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 24mm | 24",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "PF管 MFS-28(30m巻)*一重波",
+          "product-code": "MFS28",
+          "score": 0.480985194
+        },
+        {
+          "master_id": 10002,
+          "product-name": "エフレックスベルマウス30Φ",
+          "product-code": "FM30",
+          "score": 0.475617647
+        },
+        {
+          "master_id": 10003,
+          "product-name": "丸型露出ボックス G28 1方出",
+          "product-code": "M281",
+          "score": 0.467822164
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 15,
+      "mixed": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 30mm | 30",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "S形ア-ス棒 単独式 L=300",
+          "product-code": "NSF300",
+          "score": 0.522929668
+        },
+        {
+          "master_id": 10002,
+          "product-name": "何でも継手30加工",
+          "product-code": "NT30K",
+          "score": 0.522260606
+        },
+        {
+          "master_id": 10003,
+          "product-name": "エフレックス本体FEP30Φ",
+          "product-code": "FP30",
+          "score": 0.498143554
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 16,
+      "mixed": "硬質ﾋﾞﾆﾙ電線管 VE16mm | VE16",
+      "quantity": 57
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "VE16硬質ビニル電線管(4m)ベージュ",
+          "product-code": "VE16J4",
+          "score": 0.886459649
+        },
+        {
+          "master_id": 10002,
+          "product-name": "VE16硬質ビニル電線管(4m)グレー",
+          "product-code": "VE16",
+          "score": 0.864005446
+        },
+        {
+          "master_id": 10003,
+          "product-name": "硬質ビニール電線管S 16ミルキー",
+          "product-code": "VE16MS",
+          "score": 0.859173536
+        }
+      ],
+      "quantity": 57
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 17,
+      "mixed": "合成樹脂製可とう電線管 PF-S16mm  1重管 | PF-S16",
+      "quantity": 363
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "PF管 MFS-16(50m巻)*一重波",
+          "product-code": "MFS16",
+          "score": 0.97453
+        },
+        {
+          "master_id": 10002,
+          "product-name": "PF管 MFS-16(50m巻)*一重波",
+          "product-code": "MFS16",
+          "score": 0.973689675
+        },
+        {
+          "master_id": 10003,
+          "product-name": "PF管 MFS-16(50m巻)*一重波",
+          "product-code": "MMFS16",
+          "score": 0.960537314
+        }
+      ],
+      "quantity": 363
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 18,
+      "mixed": "合成樹脂製可とう電線管 PF-S22mm  1重管 | PF-S22",
+      "quantity": 304
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "PF管 MFS-22(50m巻)*一重波",
+          "product-code": "MFS22",
+          "score": 0.972154737
+        },
+        {
+          "master_id": 10002,
+          "product-name": "PF管 MFS-22(50m巻)*一重波",
+          "product-code": "MFS22",
+          "score": 0.970285892
+        },
+        {
+          "master_id": 10003,
+          "product-name": "PF管 MFS-22(50m巻)*一重波",
+          "product-code": "MFS22",
+          "score": 0.956192911
+        }
+      ],
+      "quantity": 304
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 19,
+      "mixed": "合成樹脂製可とう電線管 PF-S28mm  1重管 | PF-S28",
+      "quantity": 29
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "PF管 MFS-28(30m巻)*一重波",
+          "product-code": "MFS28",
+          "score": 0.975580275
+        },
+        {
+          "master_id": 10002,
+          "product-name": "PF管 MFS-28(30m巻)*一重波",
+          "product-code": "MFS28",
+          "score": 0.974647582
+        },
+        {
+          "master_id": 10003,
+          "product-name": "PF管 MFS-28(30m巻)*一重波",
+          "product-code": "MMFS28",
+          "score": 0.96596694
+        }
+      ],
+      "quantity": 29
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 20,
+      "mixed": "波付硬質ﾎﾟﾘｴﾁﾚﾝ電線管 FEP30mm | FEP30",
+      "quantity": 386
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "エフレックス本体FEP30Φ",
+          "product-code": "FP30",
+          "score": 0.952469468
+        },
+        {
+          "master_id": 10002,
+          "product-name": "エフレックス本体FEP40Φ",
+          "product-code": "FP40",
+          "score": 0.899824083
+        },
+        {
+          "master_id": 10003,
+          "product-name": "エフレックス本体FEP50Φ",
+          "product-code": "FP50",
+          "score": 0.885318756
+        }
+      ],
+      "quantity": 386
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 21,
+      "mixed": "波付硬質ﾎﾟﾘｴﾁﾚﾝ電線管 FEP50mm | FEP50",
+      "quantity": 288
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "エフレックス本体FEP50Φ",
+          "product-code": "FP50",
+          "score": 0.948080778
+        },
+        {
+          "master_id": 10002,
+          "product-name": "エフレックス本体FEP40Φ",
+          "product-code": "FP40",
+          "score": 0.902377844
+        },
+        {
+          "master_id": 10003,
+          "product-name": "エフレックス本体FEP80Φ",
+          "product-code": "FP80",
+          "score": 0.894075215
+        }
+      ],
+      "quantity": 288
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 22,
+      "mixed": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 1方出 ﾈｼﾞﾅｼ用 | E19-1",
+      "quantity": 12
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "19ネジナシ丸形BOX1方出・鋼板",
+          "product-code": "NM191S",
+          "score": 0.816773355
+        },
+        {
+          "master_id": 10002,
+          "product-name": "19ネジナシ丸形BOXS2方出・鋼板",
+          "product-code": "NM19SS",
+          "score": 0.796505511
+        },
+        {
+          "master_id": 10003,
+          "product-name": "19ネジナシ丸形BOX3方出・鋼板",
+          "product-code": "NM193S",
+          "score": 0.769325
+        }
+      ],
+      "quantity": 12
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 23,
+      "mixed": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 2方出 ﾈｼﾞﾅｼ用 | E19-2",
+      "quantity": 29
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "19ネジナシ丸形BOXS2方出・鋼板",
+          "product-code": "NM19SS",
+          "score": 0.811459124
+        },
+        {
+          "master_id": 10002,
+          "product-name": "19ネジナシ丸形BOX1方出・鋼板",
+          "product-code": "NM191S",
+          "score": 0.805242598
+        },
+        {
+          "master_id": 10003,
+          "product-name": "19ネジナシ丸形BOX3方出・鋼板",
+          "product-code": "NM193S",
+          "score": 0.773696542
+        }
+      ],
+      "quantity": 29
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 24,
+      "mixed": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 3方出 ﾈｼﾞﾅｼ用 | E19-3",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "19ネジナシ丸形BOX3方出・鋼板",
+          "product-code": "NM193S",
+          "score": 0.797367692
+        },
+        {
+          "master_id": 10002,
+          "product-name": "19ネジナシ丸形BOX1方出・鋼板",
+          "product-code": "NM191S",
+          "score": 0.796322346
+        },
+        {
+          "master_id": 10003,
+          "product-name": "19ネジナシ丸形BOXS2方出・鋼板",
+          "product-code": "NM19SS",
+          "score": 0.792118311
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 25,
+      "mixed": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 4方出 ﾈｼﾞﾅｼ用 | E19-4",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "19ネジナシ丸形BOX1方出・鋼板",
+          "product-code": "NM191S",
+          "score": 0.7967
+        },
+        {
+          "master_id": 10002,
+          "product-name": "19ネジナシ丸形BOXS2方出・鋼板",
+          "product-code": "NM19SS",
+          "score": 0.790491641
+        },
+        {
+          "master_id": 10003,
+          "product-name": "19ネジナシ丸形BOX3方出・鋼板",
+          "product-code": "NM193S",
+          "score": 0.773445487
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 26,
+      "mixed": "露出ｽｲｯﾁﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 1個用 1方出 | E19-1個",
+      "quantity": 19
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじなし露出スイッチボックス1方出E19",
+          "product-code": "DS70191K",
+          "score": 0.735451519
+        },
+        {
+          "master_id": 10002,
+          "product-name": "19ネジナシ丸形BOX1方出・鋼板",
+          "product-code": "NM191S",
+          "score": 0.710940897
+        },
+        {
+          "master_id": 10003,
+          "product-name": "丸型露出ボックス C19 1方出",
+          "product-code": "M191",
+          "score": 0.700239778
+        }
+      ],
+      "quantity": 19
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 27,
+      "mixed": "丸形露出ﾎﾞｯｸｽ (厚鋼用) G16  1方出 | G16-1",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "丸型露出ボックス G16 1方出",
+          "product-code": "M161",
+          "score": 0.735809743
+        },
+        {
+          "master_id": 10002,
+          "product-name": "丸型露出ボックス G16 S2方出",
+          "product-code": "M16S",
+          "score": 0.726719499
+        },
+        {
+          "master_id": 10003,
+          "product-name": "丸型露出ボックス1方出(鋳鉄製)G22",
+          "product-code": "DFZ2522P",
+          "score": 0.720329285
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 28,
+      "mixed": "露出ｽｲｯﾁﾎﾞｯｸｽ (厚鋼用) G16  1個用 1方出 | G16-1個",
+      "quantity": 12
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "露出SWBOX1コ用1方出(鋳鉄)G16",
+          "product-code": "DFZ3016P",
+          "score": 0.683812797
+        },
+        {
+          "master_id": 10002,
+          "product-name": "丸型露出ボックス G16 1方出",
+          "product-code": "M161",
+          "score": 0.683009923
+        },
+        {
+          "master_id": 10003,
+          "product-name": "HDZ16 角形BOX 1方出・鋼板",
+          "product-code": "K1611SZ",
+          "score": 0.667436421
+        }
+      ],
+      "quantity": 12
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 29,
+      "mixed": "露出ｽｲｯﾁﾎﾞｯｸｽ (厚鋼用) G16  1個用 2方出 | G16-1個-2",
+      "quantity": 13
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "丸型露出ボックス G16 1方出",
+          "product-code": "M161",
+          "score": 0.679072857
+        },
+        {
+          "master_id": 10002,
+          "product-name": "丸型露出ボックス G16 S2方出",
+          "product-code": "M16S",
+          "score": 0.676989734
+        },
+        {
+          "master_id": 10003,
+          "product-name": "露出SWBOX1コ用1方出(鋳鉄)G16",
+          "product-code": "DFZ3016P",
+          "score": 0.668092847
+        }
+      ],
+      "quantity": 13
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 30,
+      "mixed": "ｱｳﾄﾚｯﾄﾎﾞｯｸｽ 4角 中浅形 102□×44mm ｶﾊﾞｰ付 | 102x44",
+      "quantity": 127
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "102 1ケ用 スイッチカバー",
+          "product-code": "CVMSB",
+          "score": 0.639557421
+        },
+        {
+          "master_id": 10002,
+          "product-name": "O.BOX黒102×44(16-22)",
+          "product-code": "OBM44B",
+          "score": 0.639557421
+        },
+        {
+          "master_id": 10003,
+          "product-name": "埋込中形四角アウトレットボックス(浅型)",
+          "product-code": "CDO4A",
+          "score": 0.639462411
+        }
+      ],
+      "quantity": 127
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 31,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 150×150×100mm | 150x150x100",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "鉄製防水P・BOX 150□×100",
+          "product-code": "YPX1510WP",
+          "score": 0.661720455
+        },
+        {
+          "master_id": 10002,
+          "product-name": "鉄製防水P・BOX 100□×100",
+          "product-code": "YPX1010WP",
+          "score": 0.626551569
+        },
+        {
+          "master_id": 10003,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.624506354
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 32,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 200×200×100mm | 200x200x100",
+      "quantity": 30
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.645254612
+        },
+        {
+          "master_id": 10002,
+          "product-name": "SUS防水PBOX200□×200",
+          "product-code": "SPX2020KWP",
+          "score": 0.610846817
+        },
+        {
+          "master_id": 10003,
+          "product-name": "プルボックス SUS",
+          "product-code": "SPX2010WP",
+          "score": 0.597094476
+        }
+      ],
+      "quantity": 30
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 33,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 200×200×200mm | 200x200x200",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.641690552
+        },
+        {
+          "master_id": 10002,
+          "product-name": "SUS防水PBOX200□×200",
+          "product-code": "SPX2020Y",
+          "score": 0.615506709
+        },
+        {
+          "master_id": 10003,
+          "product-name": "SUS完防P・BOX 200□×200",
+          "product-code": "SPX2020KWP",
+          "score": 0.590334
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 34,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 400×400×300mm | 400x400x300",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "SUS防水PBOX400□×300",
+          "product-code": "SPX4030Y",
+          "score": 0.597397864
+        },
+        {
+          "master_id": 10002,
+          "product-name": "鉄製防水P・BOX 600□×600",
+          "product-code": "YPX6060WP",
+          "score": 0.589768529
+        },
+        {
+          "master_id": 10003,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.583026409
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 35,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 500×500×300mm | 500x500x300",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "鉄製防水P・BOX 600□×600",
+          "product-code": "YPX6060WP",
+          "score": 0.604051709
+        },
+        {
+          "master_id": 10002,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.585043371
+        },
+        {
+          "master_id": 10003,
+          "product-name": "SUS防水PBOX600□×500",
+          "product-code": "SPX6050Y",
+          "score": 0.578523219
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 36,
+      "mixed": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 500×500×400mm | 500x500x400",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "鉄製防水P・BOX 600□×600",
+          "product-code": "YPX6060WP",
+          "score": 0.612019539
+        },
+        {
+          "master_id": 10002,
+          "product-name": "鉄製防水P・BOX 200□×150",
+          "product-code": "YPX2015WP",
+          "score": 0.593628824
+        },
+        {
+          "master_id": 10003,
+          "product-name": "SUS防水PBOX600□×500",
+          "product-code": "SPX6050Y",
+          "score": 0.586372197
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 37,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 1.6mm | IV1.6",
+      "quantity": 1524
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 1.6 ミリ(緑)",
+          "product-code": "IV16G",
+          "score": 0.908646524
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 2.0 ミリ(緑)",
+          "product-code": "IV20G",
+          "score": 0.879584968
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV2.0 赤・白・黒・青・緑",
+          "product-code": "IV20",
+          "score": 0.830706775
+        }
+      ],
+      "quantity": 1524
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 38,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 2.0mm | IV2.0",
+      "quantity": 1699
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 2.0 ミリ(緑)",
+          "product-code": "IV20G",
+          "score": 0.90291
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 2.0 ミリ(緑)",
+          "product-code": "IV20G",
+          "score": 0.859569132
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV2.0 赤・白・黒・青・緑",
+          "product-code": "IV20",
+          "score": 0.84443891
+        }
+      ],
+      "quantity": 1699
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 39,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 2附 | IV2",
+      "quantity": 66
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.823763251
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.818969667
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.807855666
+        }
+      ],
+      "quantity": 66
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 40,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 5.5附 | IV5.5",
+      "quantity": 179
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.883893192
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.879042089
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV線 5.5 スケア(緑)",
+          "product-code": "IV55G",
+          "score": 0.859705627
+        }
+      ],
+      "quantity": 179
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 41,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 8附 | IV8",
+      "quantity": 97
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 8 スケア(緑)",
+          "product-code": "IV8G",
+          "score": 0.884853601
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 8 スケア(緑)",
+          "product-code": "IV8G",
+          "score": 0.884828508
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV線 8 スケア(緑)",
+          "product-code": "IV8G",
+          "score": 0.879272699
+        }
+      ],
+      "quantity": 97
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 42,
+      "mixed": "600Vﾋﾞﾆﾙ絶縁電線 IV 14附 | IV14",
+      "quantity": 15
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 14 スケア(緑)",
+          "product-code": "IV14G",
+          "score": 0.892966568
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600V IV線 14 スケア(緑)",
+          "product-code": "IV14G",
+          "score": 0.888948083
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV線 14 スケア(緑)",
+          "product-code": "IV14G",
+          "score": 0.888885617
+        }
+      ],
+      "quantity": 15
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 43,
+      "mixed": "導入線 1.2mm | 1.2",
+      "quantity": 122
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "予備線1.2mm 緑(300m巻)",
+          "product-code": "Y12F",
+          "score": 0.993200779
+        },
+        {
+          "master_id": 10002,
+          "product-name": "銅バインド線1.2mm (300m)",
+          "product-code": "BCV12",
+          "score": 0.993200779
+        },
+        {
+          "master_id": 10003,
+          "product-name": "予備線1.2mm 緑(300m巻)",
+          "product-code": "#Y12F",
+          "score": 0.806954741
+        }
+      ],
+      "quantity": 122
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 44,
+      "mixed": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 1.6mm-2C | VVF1.6-2C",
+      "quantity": 45
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ケーブル",
+          "product-code": "VVF162",
+          "score": 0.780113101
+        },
+        {
+          "master_id": 10002,
+          "product-name": "Fケーブル1.6X2C(愛知)",
+          "product-code": "AF162",
+          "score": 0.75974834
+        },
+        {
+          "master_id": 10003,
+          "product-name": "Fケーブル1.6X2C",
+          "product-code": "YF162",
+          "score": 0.758750141
+        }
+      ],
+      "quantity": 45
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 45,
+      "mixed": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 1.6mm-3C | VVF1.6-3C",
+      "quantity": 269
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "Fケーブル1.6X3C",
+          "product-code": "YF163",
+          "score": 0.75436753
+        },
+        {
+          "master_id": 10002,
+          "product-name": "Fケーブル1.6X3C(愛知)",
+          "product-code": "AF163",
+          "score": 0.754221082
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ケーブル",
+          "product-code": "VVF163",
+          "score": 0.772289157
+        }
+      ],
+      "quantity": 269
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 46,
+      "mixed": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 2.0mm-3C | VVF2.0-3C",
+      "quantity": 458
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "Fケーブル2.0X3C",
+          "product-code": "YF203",
+          "score": 0.80791682
+        },
+        {
+          "master_id": 10002,
+          "product-name": "Fケーブル2.0X2C",
+          "product-code": "YF202",
+          "score": 0.799772322
+        },
+        {
+          "master_id": 10003,
+          "product-name": "Fケーブル2.6X3C",
+          "product-code": "YF263",
+          "score": 0.791402698
+        }
+      ],
+      "quantity": 458
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 47,
+      "mixed": "600V架橋ﾎﾟﾘ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CV 3.5附-3C | CV3.5-3C",
+      "quantity": 181
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600Vケーブル CV5.5X4C",
+          "product-code": "CV554",
+          "score": 0.733079553
+        },
+        {
+          "master_id": 10002,
+          "product-name": "92-JA2 直線接続材  3M",
+          "product-code": "92JA2",
+          "score": 0.719037652
+        },
+        {
+          "master_id": 10003,
+          "product-name": "92-JB2 分岐用接続材 3M",
+          "product-code": "92JB2",
+          "score": 0.715035081
+        }
+      ],
+      "quantity": 181
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 48,
+      "mixed": "600V架橋ﾎﾟﾘ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CV 14附-3C | CV14-3C",
+      "quantity": 5
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 14 スケア(緑)",
+          "product-code": "IV14G",
+          "score": 0.739579916
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600Vケーブル CV5.5X4C",
+          "product-code": "CV554",
+          "score": 0.713589
+        },
+        {
+          "master_id": 10003,
+          "product-name": "92-JB2 分岐用接続材 3M",
+          "product-code": "92JB2",
+          "score": 0.703104734
+        }
+      ],
+      "quantity": 5
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 49,
+      "mixed": "制御用ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CVV 2附-2C | CVV2-2C",
+      "quantity": 63
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600Vケーブル CVV 2X2C",
+          "product-code": "CVV22",
+          "score": 0.779302657
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600Vケーブル CVV 2X3C",
+          "product-code": "CVV23",
+          "score": 0.757435322
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600Vケーブル CVV 2X4C",
+          "product-code": "CVV24",
+          "score": 0.755445
+        }
+      ],
+      "quantity": 63
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 50,
+      "mixed": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 14附 | CV-T14",
+      "quantity": 43
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 14 スケア(緑)",
+          "product-code": "IV14G",
+          "score": 0.634805381
+        },
+        {
+          "master_id": 10002,
+          "product-name": "600Vケーブル CV 14X3C",
+          "product-code": "CV143",
+          "score": 0.591108382
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EM-IE14緑",
+          "product-code": "EMIE14G",
+          "score": 0.581311643
+        }
+      ],
+      "quantity": 43
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 51,
+      "mixed": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 22附 | CV-T22",
+      "quantity": 92
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 22 スケア(緑)",
+          "product-code": "IV22G",
+          "score": 0.633617282
+        },
+        {
+          "master_id": 10002,
+          "product-name": "EM-IE22緑",
+          "product-code": "EMIE22G",
+          "score": 0.596733153
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600Vケーブル CVT22X3C",
+          "product-code": "CVT22",
+          "score": 0.590832293
+        }
+      ],
+      "quantity": 92
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 52,
+      "mixed": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 38附 | CV-T38",
+      "quantity": 321
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "600V IV線 38 スケア(緑)",
+          "product-code": "IV38G",
+          "score": 0.62006259
+        },
+        {
+          "master_id": 10002,
+          "product-name": "EM-IE38緑",
+          "product-code": "EMIE38G",
+          "score": 0.606853
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EM-IE38緑",
+          "product-code": "EMIE38G",
+          "score": 0.602001369
+        }
+      ],
+      "quantity": 321
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 53,
+      "mixed": "耐熱電線 HP 1.2mm-5P 丸形 | HP1.2-5P",
+      "quantity": 79
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "耐熱警報用電線 HP1.2X5P",
+          "product-code": "HP125P",
+          "score": 0.922544718
+        },
+        {
+          "master_id": 10002,
+          "product-name": "耐熱警報用電線 HP1.2X10P",
+          "product-code": "HP1210P",
+          "score": 0.897875726
+        },
+        {
+          "master_id": 10003,
+          "product-name": "耐熱警報用電線 HP1.2X2C",
+          "product-code": "HP122",
+          "score": 0.89552325
+        }
+      ],
+      "quantity": 79
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 54,
+      "mixed": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 0.9mm-2C 丸形 | AE0.9-2C",
+      "quantity": 50
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "警報用電線 AE0.9X2C",
+          "product-code": "AE092",
+          "score": 0.761244953
+        },
+        {
+          "master_id": 10002,
+          "product-name": "AE0.9×3",
+          "product-code": "AE093",
+          "score": 0.745131552
+        },
+        {
+          "master_id": 10003,
+          "product-name": "警報用電線 AE0.9X2C",
+          "product-code": "AE092",
+          "score": 0.734019816
+        }
+      ],
+      "quantity": 50
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 55,
+      "mixed": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 0.9mm-4C 丸形 | AE0.9-4C",
+      "quantity": 70
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "警報用電線 AE0.9X2C",
+          "product-code": "AE092",
+          "score": 0.746637285
+        },
+        {
+          "master_id": 10002,
+          "product-name": "AE0.9×3",
+          "product-code": "AE093",
+          "score": 0.739306
+        },
+        {
+          "master_id": 10003,
+          "product-name": "警報用電線 AE0.9X4C",
+          "product-code": "AE094",
+          "score": 0.729074121
+        }
+      ],
+      "quantity": 70
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 56,
+      "mixed": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 1.2mm-2C 丸形 | AE1.2-2C",
+      "quantity": 6
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "警報用電線 AE1.2X2C",
+          "product-code": "AE122",
+          "score": 0.74632889
+        },
+        {
+          "master_id": 10002,
+          "product-name": "警報用電線 AE1.2X2C",
+          "product-code": "AE122",
+          "score": 0.745854735
+        },
+        {
+          "master_id": 10003,
+          "product-name": "警報用電線 AE1.2X3C",
+          "product-code": "AE123",
+          "score": 0.74177891
+        }
+      ],
+      "quantity": 6
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 57,
+      "mixed": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 1.2mm-4C 丸形 | AE1.2-4C",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "警報用電線 AE1.2X4C",
+          "product-code": "AE124",
+          "score": 0.749304414
+        },
+        {
+          "master_id": 10002,
+          "product-name": "警報用電線 AE1.2X2C",
+          "product-code": "AE122",
+          "score": 0.733910382
+        },
+        {
+          "master_id": 10003,
+          "product-name": "警報用電線 AE1.2X2C",
+          "product-code": "AE122",
+          "score": 0.73308152
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 58,
+      "mixed": "市内ｹｰﾌﾞﾙ CCP-P 0.65mm-10P | CCP-P0.65-10P",
+      "quantity": 104
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "構内ケーブル 0.4×10P",
+          "product-code": "FKOUNAI0410P",
+          "score": 0.578394115
+        },
+        {
+          "master_id": 10002,
+          "product-name": "EMFCPEE0.65X10P",
+          "product-code": "EMFCPEE06510P",
+          "score": 0.577578783
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EMFCPEE0.65X10P",
+          "product-code": "EMFCPEE06510P",
+          "score": 0.570383966
+        }
+      ],
+      "quantity": 104
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 59,
+      "mixed": "市内対ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CPEV 1.2mm-15P | CPEV1.2-15P",
+      "quantity": 159
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "通信線F-CPEV1.2X2P",
+          "product-code": "CPEV122P",
+          "score": 0.740508556
+        },
+        {
+          "master_id": 10002,
+          "product-name": "通信線F-CPEV1.2X1P",
+          "product-code": "CPEV121P",
+          "score": 0.735462606
+        },
+        {
+          "master_id": 10003,
+          "product-name": "通信線F-CPEV0.65X1P",
+          "product-code": "CPEV0651P",
+          "score": 0.719418
+        }
+      ],
+      "quantity": 159
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 60,
+      "mixed": "ﾃﾚﾋﾞ共聴ｹｰﾌﾞﾙ 編組同軸ｹｰﾌﾞﾙ S-5C-FB | S-5C-FB",
+      "quantity": 109
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "同軸ケーブル S5CーFB",
+          "product-code": "YS5CFB",
+          "score": 0.750395596
+        },
+        {
+          "master_id": 10002,
+          "product-name": "同軸ケーブルS5CFB 灰 箱入り",
+          "product-code": "S5CFBGB",
+          "score": 0.71078223
+        },
+        {
+          "master_id": 10003,
+          "product-name": "同軸ケーブルS5C-FB黒",
+          "product-code": "S5CFBB..",
+          "score": 0.689290345
+        }
+      ],
+      "quantity": 109
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 61,
+      "mixed": "ｹｰﾌﾞﾙ EBT0.5mm-4P 管内 | EBT0.5-4P",
+      "quantity": 108
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "EBT0.65X4C *YET0.65X2Pにて",
+          "product-code": "EBT0654",
+          "score": 0.700102
+        },
+        {
+          "master_id": 10002,
+          "product-name": "EMAE1.2×4",
+          "product-code": "EMAE124",
+          "score": 0.680293441
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EMEEF2.0×3C",
+          "product-code": "EMEEF203",
+          "score": 0.6788463
+        }
+      ],
+      "quantity": 108
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 62,
+      "mixed": "ｹｰﾌﾞﾙ CCP-P0.65mm-10P 管内 | CCP-P0.65-10P",
+      "quantity": 24
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "EMFCPEE0.65X10P",
+          "product-code": "EMFCPEE06510P",
+          "score": 0.70030266
+        },
+        {
+          "master_id": 10002,
+          "product-name": "EMFCPEE0.65X5P",
+          "product-code": "EMFCPEE0655P",
+          "score": 0.679345489
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EMFCPEE0.65X15P",
+          "product-code": "EMFCPEE06515P",
+          "score": 0.66145575
+        }
+      ],
+      "quantity": 24
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 63,
+      "mixed": "直線接続材 CPEV1.2-15P | CPEV1.2-15P",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "通信線F-CPEV1.2X1P",
+          "product-code": "CPEV121P",
+          "score": 0.760301352
+        },
+        {
+          "master_id": 10002,
+          "product-name": "通信線F-CPEV0.9X5P",
+          "product-code": "CPEV095P",
+          "score": 0.750339925
+        },
+        {
+          "master_id": 10003,
+          "product-name": "通信線F-CPEV1.2X1P",
+          "product-code": "CPEV121P",
+          "score": 0.74776113
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 64,
+      "mixed": "直線接続材 CVT22CV22 | CVT22CV22",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "92-JA2 直線接続材  3M",
+          "product-code": "92JA2",
+          "score": 0.859024882
+        },
+        {
+          "master_id": 10002,
+          "product-name": "92-JB1 分岐用接続材 3M",
+          "product-code": "92JB1",
+          "score": 0.817076147
+        },
+        {
+          "master_id": 10003,
+          "product-name": "92-JA1 直線接続材  3M",
+          "product-code": "92JA1",
+          "score": 0.816227317
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 65,
+      "mixed": "直線接続材 CV3.5-3C | CV3.5-3C",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "92-JA2 直線接続材  3M",
+          "product-code": "92JA2",
+          "score": 0.937346399
+        },
+        {
+          "master_id": 10002,
+          "product-name": "92-JA1 直線接続材  3M",
+          "product-code": "92JA1",
+          "score": 0.92147547
+        },
+        {
+          "master_id": 10003,
+          "product-name": "92-JB2 分岐用接続材 3M",
+          "product-code": "92JB2",
+          "score": 0.915201187
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 66,
+      "mixed": "露出ｺﾝｾﾝﾄ 2P15Ax2 接地極付 | 2P15Ax2",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地ダブルコンセント(送り端子付き)",
+          "product-code": "#WK3004W",
+          "score": 0.68878746
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ヌケドメセツチダブルコン/ロシュツ",
+          "product-code": "WK3064",
+          "score": 0.669122279
+        },
+        {
+          "master_id": 10003,
+          "product-name": "接地角型コンセント 125V",
+          "product-code": "#WK3001W",
+          "score": 0.668452203
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 67,
+      "mixed": "埋込ｺﾝｾﾝﾄ 3P20Ax1E付200V 新金P | 3P20Ax1",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー新金属コンセントプレート",
+          "product-code": "#WN9513",
+          "score": 0.740975261
+        },
+        {
+          "master_id": 10002,
+          "product-name": "3P20A引掛埋込コンセント・B",
+          "product-code": "#WF2320BK",
+          "score": 0.740975261
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー埋込スイッチC",
+          "product-code": "#WN5002",
+          "score": 0.762532
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 68,
+      "mixed": "人感ｾﾝｻｰ 親機 | 親機",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "熱線センサ付自動SW親器",
+          "product-code": "WTK2401K",
+          "score": 0.631047964
+        },
+        {
+          "master_id": 10002,
+          "product-name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "product-code": "WTK24818",
+          "score": 0.631047964
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フル2線熱線センサ付自動SW親器広角・光",
+          "product-code": "WRT3364K",
+          "score": 0.631047964
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 69,
+      "mixed": "人感ｾﾝｻｰ 子機 | 子機",
+      "quantity": 6
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フル2線熱線センサ付自動SW(子器広角検",
+          "product-code": "WRT3365",
+          "score": 0.678373694
+        },
+        {
+          "master_id": 10002,
+          "product-name": "天井取付熱線センサ付自動スイッチ(子器・",
+          "product-code": "WTK29318",
+          "score": 0.678373694
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.630845904
+        }
+      ],
+      "quantity": 6
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 70,
+      "mixed": "人感ｾﾝｻｰ(換気連動) 子機 | 子機",
+      "quantity": 5
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ(子器・",
+          "product-code": "WTK2933K",
+          "score": 0.682382584
+        },
+        {
+          "master_id": 10002,
+          "product-name": "天井取付熱線センサ付自動スイッチ(子器・",
+          "product-code": "WTK29318",
+          "score": 0.641604066
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ(子器・",
+          "product-code": "WTK29318",
+          "score": 0.64081496
+        }
+      ],
+      "quantity": 5
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 71,
+      "mixed": "24時間換気扇用ｽｲｯﾁ 新金P | 新金P",
+      "quantity": 6
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.682824969
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー埋込パイロットスイッチC",
+          "product-code": "WN52421",
+          "score": 0.682824969
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.682179153
+        }
+      ],
+      "quantity": 6
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 72,
+      "mixed": "防水ｽｲｯﾁ 1Px1 | 1Px1",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "防水埋込スイッチB(片切)ライトグレー",
+          "product-code": "WS60219H",
+          "score": 0.684782505
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.672993958
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー防滴プレート1コ用",
+          "product-code": "#WN7901",
+          "score": 0.672993958
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 73,
+      "mixed": "防水ｽｲｯﾁ 1Px3 | 1Px3",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "防水埋込スイッチB(片切)ライトグレー",
+          "product-code": "WS60219H",
+          "score": 0.660576284
+        },
+        {
+          "master_id": 10002,
+          "product-name": "防水埋込スイッチC(3路)ライトグレー",
+          "product-code": "WS60229H",
+          "score": 0.644697845
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.641967058
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 74,
+      "mixed": "防水ｺﾝｾﾝﾄ 2P15Ax2E付 | 2P15Ax2E",
+      "quantity": 22
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フル接地防水ダブルコンセント",
+          "product-code": "#WK4105",
+          "score": 0.844100773
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フル接地防水ダブルコンセント",
+          "product-code": "#WK4105",
+          "score": 0.821751
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フル接地防水コンセント",
+          "product-code": "#WK4102K",
+          "score": 0.814126313
+        }
+      ],
+      "quantity": 22
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 75,
+      "mixed": "防水ｺﾝｾﾝﾄ 2P15Ax1E付200V | 2P15Ax1E",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フル接地防水ダブルコンセント",
+          "product-code": "#WK4105",
+          "score": 0.804065824
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フル接地防水ダブルコンセント",
+          "product-code": "#WK4105",
+          "score": 0.788838089
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フル接地防水コンセント",
+          "product-code": "#WK4102K",
+          "score": 0.788577437
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 76,
+      "mixed": "吊下ｺﾝｾﾝﾄ(ｺｰﾄﾞﾏｰｸⅡ) 2P15Ax3E付 | 2P15Ax3E",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地ダブルコンセント(送り端子付き)",
+          "product-code": "#WK3004W",
+          "score": 0.657400429
+        },
+        {
+          "master_id": 10002,
+          "product-name": "接地角型コンセント 125V",
+          "product-code": "#WK3001W",
+          "score": 0.655801833
+        },
+        {
+          "master_id": 10003,
+          "product-name": "リファイン露出ET付き接地コンセント",
+          "product-code": "WKS216",
+          "score": 0.649773955
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 77,
+      "mixed": "ﾊｰﾈｽ2分岐3芯 送付き | 3芯",
+      "quantity": 7
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "3分配器 1端子電流通過型 4K8K対応",
+          "product-code": "3SPFW",
+          "score": 0.531267464
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ハーネス用ジョイントボックス2分岐",
+          "product-code": "#MJ2495",
+          "score": 0.501001954
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ジョイントB 結線完了確認機能 グリーン",
+          "product-code": "WJ5293G",
+          "score": 0.501001954
+        }
+      ],
+      "quantity": 7
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 78,
+      "mixed": "ﾊｰﾈｽ用OAﾀｯﾌﾟ 4ヶ用3mLK | 4ヶ用3mLK",
+      "quantity": 7
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ハーネスOAタップ接地抜止3m4コ口グレ",
+          "product-code": "WFA6634HG",
+          "score": 0.5410676
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ハーネスOAタップ接地抜止5m4コ口グレ",
+          "product-code": "WFA6654HG",
+          "score": 0.484702259
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ハーネスOAタップ接地抜止3m4コ口グレ",
+          "product-code": "WFA6634HG",
+          "score": 0.478998125
+        }
+      ],
+      "quantity": 7
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 79,
+      "mixed": "防雨入線ｶﾊﾞｰ | 入線ｶﾊﾞｰ",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "防雨入線カバー",
+          "product-code": "WP91319",
+          "score": 0.664547443
+        },
+        {
+          "master_id": 10002,
+          "product-name": "防雨入線カバー",
+          "product-code": "WP91319",
+          "score": 0.664332032
+        },
+        {
+          "master_id": 10003,
+          "product-name": "防雨入線カバー",
+          "product-code": "WP91319",
+          "score": 0.664318562
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 80,
+      "mixed": "AS切替ｽｲｯﾁ 新金P | 新金P",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー新金属電話線プレート",
+          "product-code": "WN7581",
+          "score": 0.647179723
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属大穴電話線P",
+          "product-code": "#WN7561",
+          "score": 0.606733263
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー新金属丸型電話線プレート",
+          "product-code": "WN7580",
+          "score": 0.605176389
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 81,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px1 | 1Px1",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.755572796
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.755572796
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.755572796
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 82,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px1､PLx1 | 1Px1-PLx1",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.753083289
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.753083289
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.753083289
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 83,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px2 | 1Px2",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.756688654
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート2コ用",
+          "product-code": "#WN7502",
+          "score": 0.756688654
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.756688654
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 84,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px3 | 1Px3",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.717857301
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー埋込スイッチB",
+          "product-code": "#WN5001",
+          "score": 0.717857301
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.717857301
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 85,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 3Wx1 | 3Wx1",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー埋込スイッチC",
+          "product-code": "#WN5002",
+          "score": 0.796830237
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.796830237
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.796830237
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 86,
+      "mixed": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 3Wx1､LPx1 | 3Wx1-LPx1",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー埋込スイッチC",
+          "product-code": "#WN5002",
+          "score": 0.751753807
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "#WN7501",
+          "score": 0.751753807
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー取付枠",
+          "product-code": "#WN3700",
+          "score": 0.751753807
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 87,
+      "mixed": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax1 ｱｰｽﾀｰﾐﾅﾙ付 | 2P15Ax1",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラーダブルコンセント",
+          "product-code": "#WN1302",
+          "score": 0.751846492
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート3コ用",
+          "product-code": "#WN7503",
+          "score": 0.751846492
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー新金属プレート1コ用",
+          "product-code": "WN7501",
+          "score": 0.750787556
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 88,
+      "mixed": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax1 接地極付 | 2P15Ax1接地",
+      "quantity": 7
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー接地ダブルコンセント",
+          "product-code": "#WN1512K",
+          "score": 0.82004559
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート3コ用",
+          "product-code": "#WN7503",
+          "score": 0.82003361
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラーアースターミナル付接地ダブコン",
+          "product-code": "#WN11329",
+          "score": 0.772854
+        }
+      ],
+      "quantity": 7
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 89,
+      "mixed": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax2 ｱｰｽﾀｰﾐﾅﾙ付 | 2P15Ax2",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー新金属プレート3コ用",
+          "product-code": "#WN7503",
+          "score": 0.756308317
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラーダブルコンセント",
+          "product-code": "#WN1302",
+          "score": 0.756308317
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラー接地ダブルコンセント",
+          "product-code": "#WN1512K",
+          "score": 0.750114202
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 90,
+      "mixed": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax2 接地極付 | 2P15Ax2接地",
+      "quantity": 17
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フルカラー接地ダブルコンセント",
+          "product-code": "#WN1512K",
+          "score": 0.821973205
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー新金属プレート3コ用",
+          "product-code": "#WN7503",
+          "score": 0.821962118
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラーアースターミナル付接地ダブコン",
+          "product-code": "#WN11329",
+          "score": 0.774027884
+        }
+      ],
+      "quantity": 17
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 91,
+      "mixed": "埋込防水ｽｲｯﾁ 1P(WP)x1 | 1P(WP)x1",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "防水埋込スイッチB(片切)ライトグレー",
+          "product-code": "#WS60219H",
+          "score": 0.814053059
+        },
+        {
+          "master_id": 10002,
+          "product-name": "防水埋込スイッチB(片切)ライトグレー",
+          "product-code": "WS60219H",
+          "score": 0.773244381
+        },
+        {
+          "master_id": 10003,
+          "product-name": "防水埋込スイッチB(片切)ライトグレー",
+          "product-code": "#WS60219H",
+          "score": 0.699528575
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 92,
+      "mixed": "引留金具-腕金 75x75x700 | 75x75x700",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "コ型金物(ラック金具)東北型",
+          "product-code": "RUCN",
+          "score": 0.525402546
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ボルト 1/2×100",
+          "product-code": "4BN100",
+          "score": 0.525402546
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ボルト 1/2×120",
+          "product-code": "4BN120",
+          "score": 0.524365425
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 93,
+      "mixed": "ﾒｯｾﾝｼﾞｬｰﾜｲﾔｰ 22mm2 | 22mm2",
+      "quantity": 134
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "G22  パイプ  HDZ",
+          "product-code": "#GP22",
+          "score": 0.553031504
+        },
+        {
+          "master_id": 10002,
+          "product-name": "PF管 MFS-22(50m巻)*一重波",
+          "product-code": "MFS22",
+          "score": 0.540717542
+        },
+        {
+          "master_id": 10003,
+          "product-name": "600V IV22 赤・白・黒・青・緑",
+          "product-code": "IV22",
+          "score": 0.530685842
+        }
+      ],
+      "quantity": 134
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 94,
+      "mixed": "埋設標識ｼｰﾄ 150×50 2倍 | 150x50",
+      "quantity": 274
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "埋設シ-ト 低圧電力用 W=150 W",
+          "product-code": "NNDWL",
+          "score": 0.795565
+        },
+        {
+          "master_id": 10002,
+          "product-name": "埋設 標識シート",
+          "product-code": "MHSDT",
+          "score": 0.750941575
+        },
+        {
+          "master_id": 10003,
+          "product-name": "埋設 標識シート",
+          "product-code": "MHSST",
+          "score": 0.712961435
+        }
+      ],
+      "quantity": 274
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 95,
+      "mixed": "接地極埋設表示板 金属製 | 金属製",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地埋設標 刻印",
+          "product-code": "3005",
+          "score": 0.708708465
+        },
+        {
+          "master_id": 10002,
+          "product-name": "接地極埋設標",
+          "product-code": "EF191K",
+          "score": 0.617812812
+        },
+        {
+          "master_id": 10003,
+          "product-name": "接地埋設標 刻印",
+          "product-code": "3005",
+          "score": 0.608849108
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 96,
+      "mixed": "ｹｰﾌﾞﾙ埋設標 ｺﾝｸﾘ製 | ｺﾝｸﾘ製",
+      "quantity": 13
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "国交省型埋設標 本体",
+          "product-code": "MHK300",
+          "score": 0.53120178
+        },
+        {
+          "master_id": 10002,
+          "product-name": "接地埋設標示板",
+          "product-code": "8811",
+          "score": 0.531071365
+        },
+        {
+          "master_id": 10003,
+          "product-name": "接地埋設標 刻印",
+          "product-code": "3005",
+          "score": 0.516341567
+        }
+      ],
+      "quantity": 13
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 97,
+      "mixed": "H.H_H1-6重耐蓋共 600x600x600 R8K-60 | 600x600x600",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "溶融亜鉛メッキPBOX 600□×400",
+          "product-code": "ZPX6040Y",
+          "score": 0.580742717
+        },
+        {
+          "master_id": 10002,
+          "product-name": "HDZ900x800x600 P・BOX",
+          "product-code": "ZPX908060Y",
+          "score": 0.560046256
+        },
+        {
+          "master_id": 10003,
+          "product-name": "鉄製P・BOX 600□×500 E付",
+          "product-code": "YPX6050",
+          "score": 0.559163332
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 98,
+      "mixed": "1Q 盤 類(標準) | 1Q",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "埋設シ-ト 低圧電力用 W=150 W",
+          "product-code": "NNDWL",
+          "score": 0.441792339
+        },
+        {
+          "master_id": 10002,
+          "product-name": "埋込スイッチボックス1個用(塗代付)",
+          "product-code": "CSW1N",
+          "score": 0.441115886
+        },
+        {
+          "master_id": 10003,
+          "product-name": "埋込スイッチボックス1個用(塗代付)",
+          "product-code": "CSW1N",
+          "score": 0.432976365
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 99,
+      "mixed": "動力盤 P-K-AC | P-K-AC",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "6KV  PDC38",
+          "product-code": "6KPDC38",
+          "score": 0.477865547
+        },
+        {
+          "master_id": 10002,
+          "product-name": "盤用キャビネット 露出型",
+          "product-code": "B1246C",
+          "score": 0.475940287
+        },
+        {
+          "master_id": 10003,
+          "product-name": "平刃形 埋込コンセント",
+          "product-code": "9620N",
+          "score": 0.463903844
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 100,
+      "mixed": "動力盤 P-K | P-K",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "盤用キャビネット 露出型",
+          "product-code": "B1246C",
+          "score": 0.474446297
+        },
+        {
+          "master_id": 10002,
+          "product-name": "6KV  PDC38",
+          "product-code": "6KPDC38",
+          "score": 0.448804796
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ソウサヨウ パイロツト ウメコミ シン",
+          "product-code": "BL6002K",
+          "score": 0.430745244
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 101,
+      "mixed": "電灯盤 L-K | L-K",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "CAT5E 4P UTP LB(TK)",
+          "product-code": "NETSTARC5ELBTK",
+          "score": 0.536492586
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ねじなし電線管 E19",
+          "product-code": "DW819K",
+          "score": 0.514133155
+        },
+        {
+          "master_id": 10003,
+          "product-name": "リード端子 φ14用 22sq×300",
+          "product-code": "NB14T",
+          "score": 0.509106457
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 102,
+      "mixed": "電灯盤 L-T屋外防水 | L-T",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "フル接地防水ダブルコンセント",
+          "product-code": "#WK4105",
+          "score": 0.591535926
+        },
+        {
+          "master_id": 10002,
+          "product-name": "端末処理材 屋外用 60sq",
+          "product-code": "NPAT02TN",
+          "score": 0.578267872
+        },
+        {
+          "master_id": 10003,
+          "product-name": "6k端末ハイーKタームCET38・60",
+          "product-code": "#92E732JEM",
+          "score": 0.570135951
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 103,
+      "mixed": "低圧動力盤 No.1 改修 | No.1",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "埋設シ-ト 低圧電力用 W=150 W",
+          "product-code": "NNDWL",
+          "score": 0.573330879
+        },
+        {
+          "master_id": 10002,
+          "product-name": "埋設シ-ト 低圧電力用 W=150 W",
+          "product-code": "NNDWL",
+          "score": 0.571863651
+        },
+        {
+          "master_id": 10003,
+          "product-name": "埋設シ-ト 高圧電力用 W=150 W",
+          "product-code": "NNDWH",
+          "score": 0.5369
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 104,
+      "mixed": "分岐盤 既設東5 改修 | 東5",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ショイントボックス",
+          "product-code": "WJ3105",
+          "score": 0.536672235
+        },
+        {
+          "master_id": 10002,
+          "product-name": "フルカラー絶縁ワンタッチ取付枠2型",
+          "product-code": "WN3710",
+          "score": 0.483536094
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フルカラーモダンプレート1コ用・W",
+          "product-code": "WN6001W",
+          "score": 0.483536094
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 105,
+      "mixed": "2H 照明器具(標準) | 2H",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ワイドLED埋込逆位相調光スイッチB",
+          "product-code": "WT57572W",
+          "score": 0.5260548
+        },
+        {
+          "master_id": 10002,
+          "product-name": "コスモワイド新金属プレート2型1連",
+          "product-code": "WTC9201K",
+          "score": 0.522498548
+        },
+        {
+          "master_id": 10003,
+          "product-name": "フル2線式リモコン 調光スイッチ",
+          "product-code": "WRT57319W",
+          "score": 0.522280872
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 106,
+      "mixed": "照明器具 A | A",
+      "quantity": 36
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "product-code": "WTK24818",
+          "score": 0.557336926
+        },
+        {
+          "master_id": 10002,
+          "product-name": "埋込セパレートセルコン36AN・NT",
+          "product-code": "FSK90731C",
+          "score": 0.55724436
+        },
+        {
+          "master_id": 10003,
+          "product-name": "直付セパレートセルコン36AN・NT",
+          "product-code": "FSK90531Z",
+          "score": 0.550822675
+        }
+      ],
+      "quantity": 36
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 107,
+      "mixed": "照明器具 B | B",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.545285
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ライトコントロール(LED(LC)用)",
+          "product-code": "NQ20346",
+          "score": 0.537639678
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "product-code": "WTK24818",
+          "score": 0.533048272
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 108,
+      "mixed": "照明器具 C | C",
+      "quantity": 32
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ライトコントロール(LED(LC)用)",
+          "product-code": "NQ20346",
+          "score": 0.565552294
+        },
+        {
+          "master_id": 10002,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.551472783
+        },
+        {
+          "master_id": 10003,
+          "product-name": "直付セパレートセルコン36AN・NT",
+          "product-code": "FSK90531Z",
+          "score": 0.534827411
+        }
+      ],
+      "quantity": 32
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 109,
+      "mixed": "照明器具 D | D",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.595499396
+        },
+        {
+          "master_id": 10002,
+          "product-name": "直付セパレートセルコン36AN・NT",
+          "product-code": "FSK90531Z",
+          "score": 0.577556968
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "product-code": "WTK24818",
+          "score": 0.576223791
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 110,
+      "mixed": "照明器具 E | E",
+      "quantity": 17
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ねじなし電線管 E19",
+          "product-code": "DW819K",
+          "score": 0.566251516
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ア-ス棒 連結式 φ14×1500",
+          "product-code": "NBKJ",
+          "score": 0.561174572
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.553750813
+        }
+      ],
+      "quantity": 17
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 111,
+      "mixed": "照明器具 F | F",
+      "quantity": 4
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.522104144
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ライトコントロール(LED(LC)用)",
+          "product-code": "NQ20346",
+          "score": 0.514470458
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "product-code": "WTK24818",
+          "score": 0.504599
+        }
+      ],
+      "quantity": 4
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 112,
+      "mixed": "照明器具 G | G",
+      "quantity": 7
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.525991261
+        },
+        {
+          "master_id": 10002,
+          "product-name": "コスモワイド21熱線センサ付自動スイッチ",
+          "product-code": "WTC5820W",
+          "score": 0.520582318
+        },
+        {
+          "master_id": 10003,
+          "product-name": "ワイドLED埋込逆位相調光スイッチB",
+          "product-code": "WT57572W",
+          "score": 0.516006351
+        }
+      ],
+      "quantity": 7
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 113,
+      "mixed": "照明器具 H | H",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.528415322
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ライトコントロール(LED(LC)用)",
+          "product-code": "NQ20346",
+          "score": 0.51129967
+        },
+        {
+          "master_id": 10003,
+          "product-name": "コスモワイド21熱線センサ付自動スイッチ",
+          "product-code": "WTC5820W",
+          "score": 0.51053977
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 114,
+      "mixed": "照明器具 I | I",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.556462348
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ワイドLED埋込逆位相調光スイッチB",
+          "product-code": "WT57572W",
+          "score": 0.553349197
+        },
+        {
+          "master_id": 10003,
+          "product-name": "埋込セパレートセルコン36AN・NT",
+          "product-code": "FSK90731C",
+          "score": 0.54584372
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 115,
+      "mixed": "照明器具 L | L",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ライトコントロール(LED(LC)用)",
+          "product-code": "NQ20346",
+          "score": 0.584494233
+        },
+        {
+          "master_id": 10002,
+          "product-name": "コスモワイド21熱線センサ付自動スイッチ",
+          "product-code": "WTC5820W",
+          "score": 0.562967658
+        },
+        {
+          "master_id": 10003,
+          "product-name": "天井取付熱線センサ付自動スイッチ子器",
+          "product-code": "WTK2910K",
+          "score": 0.542222142
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 116,
+      "mixed": "誘導標識 a | a",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地埋設標示板",
+          "product-code": "8811",
+          "score": 0.478388965
+        },
+        {
+          "master_id": 10002,
+          "product-name": "警報用電線 AE1.2X3C",
+          "product-code": "AE123",
+          "score": 0.476761788
+        },
+        {
+          "master_id": 10003,
+          "product-name": "接地埋設標 刻印",
+          "product-code": "3005",
+          "score": 0.466313124
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 117,
+      "mixed": "誘導標識 b | b",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地埋設標示板",
+          "product-code": "8811",
+          "score": 0.48441124
+        },
+        {
+          "master_id": 10002,
+          "product-name": "埋設 標識シート",
+          "product-code": "MHSST",
+          "score": 0.470926255
+        },
+        {
+          "master_id": 10003,
+          "product-name": "接地埋設標 刻印",
+          "product-code": "3005",
+          "score": 0.470847279
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 118,
+      "mixed": "誘導標識 c | c",
+      "quantity": 2
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "接地埋設標示板",
+          "product-code": "8811",
+          "score": 0.488323122
+        },
+        {
+          "master_id": 10002,
+          "product-name": "警報用電線 AE1.2X3C",
+          "product-code": "AE123",
+          "score": 0.485521734
+        },
+        {
+          "master_id": 10003,
+          "product-name": "警報用電線 AE1.2X2C",
+          "product-code": "AE122",
+          "score": 0.473936111
+        }
+      ],
+      "quantity": 2
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 119,
+      "mixed": "工場扇 450φ | 450",
+      "quantity": 3
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "連結式アース棒14φ×1500 本体",
+          "product-code": "14A",
+          "score": 0.5409863
+        },
+        {
+          "master_id": 10002,
+          "product-name": "ア-ス棒 連結式 φ14×1500",
+          "product-code": "NBKJ",
+          "score": 0.518499
+        },
+        {
+          "master_id": 10003,
+          "product-name": "リード端子 φ14用 22sq×300",
+          "product-code": "NB14T",
+          "score": 0.518499
+        }
+      ],
+      "quantity": 3
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 120,
+      "mixed": "手元開閉器 ELCB 2P20A | 2P20A",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ケースBr 防雨NCD-30 3P30A",
+          "product-code": "BCD33071K",
+          "score": 0.757087
+        },
+        {
+          "master_id": 10002,
+          "product-name": "4P20A防雨コンセント",
+          "product-code": "#WK6420",
+          "score": 0.601730764
+        },
+        {
+          "master_id": 10003,
+          "product-name": "4P20A防雨コンセント",
+          "product-code": "WK6420",
+          "score": 0.585887909
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 121,
+      "mixed": "手元開閉器 ELCB 3P100A | 3P100A",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ケースBr 防雨NCD-30 3P30A",
+          "product-code": "BCD33071K",
+          "score": 0.80611366
+        },
+        {
+          "master_id": 10002,
+          "product-name": "電子EEスイッチJIS1L形プラグインS",
+          "product-code": "EE5713",
+          "score": 0.58670032
+        },
+        {
+          "master_id": 10003,
+          "product-name": "EEスイッチ受台PCS6",
+          "product-code": "EE8932",
+          "score": 0.58670032
+        }
+      ],
+      "quantity": 1
+    }
+  },
+  {
+    "pre-convert": {
+      "id": 122,
+      "mixed": "手元開閉器 ELCB 3P100A取外 再取付 | 3P100A取外",
+      "quantity": 1
+    },
+    "converted": {
+      "candidates": [
+        {
+          "master_id": 10001,
+          "product-name": "ケースBr 防雨NCD-30 3P30A",
+          "product-code": "BCD33071K",
+          "score": 0.771298528
+        },
+        {
+          "master_id": 10002,
+          "product-name": "電子住宅用EEスイッチ・点灯照度調整形・",
+          "product-code": "EE44131K",
+          "score": 0.552166879
+        },
+        {
+          "master_id": 10003,
+          "product-name": "プラグイン式埋込EEスイッチ3A100V",
+          "product-code": "EE8413",
+          "score": 0.549618483
+        }
+      ],
+      "quantity": 1
+    }
+  }
+]

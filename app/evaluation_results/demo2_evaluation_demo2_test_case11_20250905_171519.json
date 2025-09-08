@@ -1,0 +1,2156 @@
+{
+  "evaluation_info": {
+    "demo2_output_file": "/home/aisl/okadahd-quotation-app-phase1-backen_fatima/data2/demo2_test_case11.json",
+    "ground_truth_file": "",
+    "master_db_file": "/home/aisl/okadahd-quotation-app-phase1-backen_fatima/app/master_database.csv",
+    "evaluation_timestamp": "2025-09-05T17:15:41.769117",
+    "total_conversions": 123,
+    "mode": "master_db"
+  },
+  "metrics": {
+    "hit_at_1": 0.4375,
+    "hit_at_10": 0.7812,
+    "mrr": 0.599,
+    "total_evaluated": 123,
+    "valid_evaluations": 32,
+    "successful_cases_hit10": 25,
+    "failed_cases_hit10": 7,
+    "missing_expected": 91
+  },
+  "analysis_summary": {
+    "success_rank_distribution": {
+      "rank_3": 2,
+      "rank_2": 9,
+      "rank_1": 14
+    },
+    "failure_breakdown": {
+      "not_found_in_candidates": 7,
+      "rank_beyond_10": 0,
+      "processing_errors": 91
+    },
+    "average_success_rank": 1.52,
+    "candidate_statistics": {
+      "min_candidates": 3,
+      "max_candidates": 3,
+      "avg_candidates": 3.0
+    }
+  },
+  "detailed_results": [
+    {
+      "external_name": "ﾈｼﾞﾅｼ電線管 EP19mm",
+      "expected_code": "#EP19",
+      "found": true,
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "DW119K",
+          "name": "ねじつき薄鋼電線管 C19",
+          "score": 0.814061105
+        },
+        {
+          "rank": 2,
+          "code": "DW819K",
+          "name": "ねじなし電線管 E19",
+          "score": 0.79787451
+        },
+        {
+          "rank": 3,
+          "code": "#EP19",
+          "name": "E19 パイプ",
+          "score": 0.797836304
+        }
+      ],
+      "conversion_id": 0
+    },
+    {
+      "external_name": "ﾈｼﾞﾅｼ電線管 EP25mm",
+      "expected_code": "#EP25",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "DW125K",
+          "name": "ねじつき薄鋼電線管 C25",
+          "score": 0.823985
+        },
+        {
+          "rank": 2,
+          "code": "DW825K",
+          "name": "ねじなし電線管 E25",
+          "score": 0.802542806
+        },
+        {
+          "rank": 3,
+          "code": "DW825K",
+          "name": "ねじなし電線管 E25",
+          "score": 0.801029265
+        }
+      ],
+      "conversion_id": 1
+    },
+    {
+      "external_name": "ﾈｼﾞﾅｼ電線管 EP31mm",
+      "expected_code": "DW831K",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "DW131K",
+          "name": "ねじつき薄鋼電線管 C31",
+          "score": 0.8134498
+        },
+        {
+          "rank": 2,
+          "code": "DW831K",
+          "name": "ねじなし電線管 E31",
+          "score": 0.802915156
+        },
+        {
+          "rank": 3,
+          "code": "#EP31",
+          "name": "E31 パイプ",
+          "score": 0.802915156
+        }
+      ],
+      "conversion_id": 2
+    },
+    {
+      "external_name": "ﾈｼﾞﾅｼ電線管 EP39mm",
+      "expected_code": "DW839K",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "DW839K",
+          "name": "ねじなし電線管 E39",
+          "score": 0.817248106
+        },
+        {
+          "rank": 2,
+          "code": "#EP39",
+          "name": "E39 パイプ",
+          "score": 0.817248106
+        },
+        {
+          "rank": 3,
+          "code": "DW839K",
+          "name": "ねじなし電線管 E39",
+          "score": 0.817238331
+        }
+      ],
+      "conversion_id": 3
+    },
+    {
+      "external_name": "ﾈｼﾞﾅｼ電線管 EP51mm",
+      "expected_code": "DW851K",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "DW851K",
+          "name": "ねじなし電線管 E51",
+          "score": 0.812310696
+        },
+        {
+          "rank": 2,
+          "code": "#EP51",
+          "name": "E51 パイプ",
+          "score": 0.8098737
+        },
+        {
+          "rank": 3,
+          "code": "#GP54",
+          "name": "G54  パイプ  HDZ",
+          "score": 0.791819811
+        }
+      ],
+      "conversion_id": 4
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ16mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 5
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ22mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 6
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GZ28mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 7
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP36mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 8
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP42mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 9
+    },
+    {
+      "external_name": "厚鋼電線管(溶融亜鉛ﾒｯｷ) GP54mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 10
+    },
+    {
+      "external_name": "ﾌﾟﾘｶﾁｭｰﾌﾞ 24mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 11
+    },
+    {
+      "external_name": "ﾌﾟﾘｶﾁｭｰﾌﾞ 30mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 12
+    },
+    {
+      "external_name": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 17mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 13
+    },
+    {
+      "external_name": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 24mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 14
+    },
+    {
+      "external_name": "ﾋﾞﾆﾙ被覆ﾌﾟﾘｶﾁｭｰﾌﾞ 30mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 15
+    },
+    {
+      "external_name": "硬質ﾋﾞﾆﾙ電線管 VE16mm",
+      "expected_code": "VE16J4",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "VE16J4",
+          "name": "VE16硬質ビニル電線管(4m)ベージュ",
+          "score": 0.886459649
+        },
+        {
+          "rank": 2,
+          "code": "VE16",
+          "name": "VE16硬質ビニル電線管(4m)グレー",
+          "score": 0.864005446
+        },
+        {
+          "rank": 3,
+          "code": "VE16MS",
+          "name": "硬質ビニール電線管S 16ミルキー",
+          "score": 0.859173536
+        }
+      ],
+      "conversion_id": 16
+    },
+    {
+      "external_name": "合成樹脂製可とう電線管 PF-S16mm  1重管",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 17
+    },
+    {
+      "external_name": "合成樹脂製可とう電線管 PF-S22mm  1重管",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 18
+    },
+    {
+      "external_name": "合成樹脂製可とう電線管 PF-S28mm  1重管",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 19
+    },
+    {
+      "external_name": "波付硬質ﾎﾟﾘｴﾁﾚﾝ電線管 FEP30mm",
+      "expected_code": "FP30",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "FP30",
+          "name": "エフレックス本体FEP30Φ",
+          "score": 0.952469468
+        },
+        {
+          "rank": 2,
+          "code": "FP40",
+          "name": "エフレックス本体FEP40Φ",
+          "score": 0.899824083
+        },
+        {
+          "rank": 3,
+          "code": "FP50",
+          "name": "エフレックス本体FEP50Φ",
+          "score": 0.885318756
+        }
+      ],
+      "conversion_id": 20
+    },
+    {
+      "external_name": "波付硬質ﾎﾟﾘｴﾁﾚﾝ電線管 FEP50mm",
+      "expected_code": "FP50",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "FP50",
+          "name": "エフレックス本体FEP50Φ",
+          "score": 0.948080778
+        },
+        {
+          "rank": 2,
+          "code": "FP40",
+          "name": "エフレックス本体FEP40Φ",
+          "score": 0.902377844
+        },
+        {
+          "rank": 3,
+          "code": "FP80",
+          "name": "エフレックス本体FEP80Φ",
+          "score": 0.894075215
+        }
+      ],
+      "conversion_id": 21
+    },
+    {
+      "external_name": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 1方出 ﾈｼﾞﾅｼ用",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 22
+    },
+    {
+      "external_name": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 2方出 ﾈｼﾞﾅｼ用",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 23
+    },
+    {
+      "external_name": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 3方出 ﾈｼﾞﾅｼ用",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 24
+    },
+    {
+      "external_name": "丸形露出ﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 4方出 ﾈｼﾞﾅｼ用",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 25
+    },
+    {
+      "external_name": "露出ｽｲｯﾁﾎﾞｯｸｽ (ﾈｼﾞﾅｼ用) E19 1個用 1方出",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 26
+    },
+    {
+      "external_name": "丸形露出ﾎﾞｯｸｽ (厚鋼用) G16  1方出",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 27
+    },
+    {
+      "external_name": "露出ｽｲｯﾁﾎﾞｯｸｽ (厚鋼用) G16  1個用 1方出",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 28
+    },
+    {
+      "external_name": "露出ｽｲｯﾁﾎﾞｯｸｽ (厚鋼用) G16  1個用 2方出",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 29
+    },
+    {
+      "external_name": "ｱｳﾄﾚｯﾄﾎﾞｯｸｽ 4角 中浅形 102□×44mm ｶﾊﾞｰ付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 30
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 150×150×100mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 31
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 200×200×100mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 32
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 200×200×200mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 33
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 400×400×300mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 34
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 500×500×300mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 35
+    },
+    {
+      "external_name": "ﾌﾟﾙﾎﾞｯｸｽ ｽﾃﾝﾚｽ製 防水 500×500×400mm",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 36
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 1.6mm",
+      "expected_code": "IV16G",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV16G",
+          "name": "600V IV線 1.6 ミリ(緑)",
+          "score": 0.908646524
+        },
+        {
+          "rank": 2,
+          "code": "IV20G",
+          "name": "600V IV線 2.0 ミリ(緑)",
+          "score": 0.879584968
+        },
+        {
+          "rank": 3,
+          "code": "IV20",
+          "name": "600V IV2.0 赤・白・黒・青・緑",
+          "score": 0.830706775
+        }
+      ],
+      "conversion_id": 37
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 2.0mm",
+      "expected_code": "IV20G",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV20G",
+          "name": "600V IV線 2.0 ミリ(緑)",
+          "score": 0.90291
+        },
+        {
+          "rank": 2,
+          "code": "IV20G",
+          "name": "600V IV線 2.0 ミリ(緑)",
+          "score": 0.859569132
+        },
+        {
+          "rank": 3,
+          "code": "IV20",
+          "name": "600V IV2.0 赤・白・黒・青・緑",
+          "score": 0.84443891
+        }
+      ],
+      "conversion_id": 38
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 2附",
+      "expected_code": "IV14",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.823763251
+        },
+        {
+          "rank": 2,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.818969667
+        },
+        {
+          "rank": 3,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.807855666
+        }
+      ],
+      "conversion_id": 39
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 5.5附",
+      "expected_code": "IV55G",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.883893192
+        },
+        {
+          "rank": 2,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.879042089
+        },
+        {
+          "rank": 3,
+          "code": "IV55G",
+          "name": "600V IV線 5.5 スケア(緑)",
+          "score": 0.859705627
+        }
+      ],
+      "conversion_id": 40
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 8附",
+      "expected_code": "IV14",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV8G",
+          "name": "600V IV線 8 スケア(緑)",
+          "score": 0.884853601
+        },
+        {
+          "rank": 2,
+          "code": "IV8G",
+          "name": "600V IV線 8 スケア(緑)",
+          "score": 0.884828508
+        },
+        {
+          "rank": 3,
+          "code": "IV8G",
+          "name": "600V IV線 8 スケア(緑)",
+          "score": 0.879272699
+        }
+      ],
+      "conversion_id": 41
+    },
+    {
+      "external_name": "600Vﾋﾞﾆﾙ絶縁電線 IV 14附",
+      "expected_code": "IV14",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV14G",
+          "name": "600V IV線 14 スケア(緑)",
+          "score": 0.892966568
+        },
+        {
+          "rank": 2,
+          "code": "IV14G",
+          "name": "600V IV線 14 スケア(緑)",
+          "score": 0.888948083
+        },
+        {
+          "rank": 3,
+          "code": "IV14G",
+          "name": "600V IV線 14 スケア(緑)",
+          "score": 0.888885617
+        }
+      ],
+      "conversion_id": 42
+    },
+    {
+      "external_name": "導入線 1.2mm",
+      "expected_code": "BCV12",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "Y12F",
+          "name": "予備線1.2mm 緑(300m巻)",
+          "score": 0.993200779
+        },
+        {
+          "rank": 2,
+          "code": "BCV12",
+          "name": "銅バインド線1.2mm (300m)",
+          "score": 0.993200779
+        },
+        {
+          "rank": 3,
+          "code": "#Y12F",
+          "name": "予備線1.2mm 緑(300m巻)",
+          "score": 0.806954741
+        }
+      ],
+      "conversion_id": 43
+    },
+    {
+      "external_name": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 1.6mm-2C",
+      "expected_code": "AF162",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "VVF162",
+          "name": "ケーブル",
+          "score": 0.780113101
+        },
+        {
+          "rank": 2,
+          "code": "AF162",
+          "name": "Fケーブル1.6X2C(愛知)",
+          "score": 0.75974834
+        },
+        {
+          "rank": 3,
+          "code": "YF162",
+          "name": "Fケーブル1.6X2C",
+          "score": 0.758750141
+        }
+      ],
+      "conversion_id": 44
+    },
+    {
+      "external_name": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 1.6mm-3C",
+      "expected_code": "AF163",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "YF163",
+          "name": "Fケーブル1.6X3C",
+          "score": 0.75436753
+        },
+        {
+          "rank": 2,
+          "code": "AF163",
+          "name": "Fケーブル1.6X3C(愛知)",
+          "score": 0.754221082
+        },
+        {
+          "rank": 3,
+          "code": "VVF163",
+          "name": "ケーブル",
+          "score": 0.772289157
+        }
+      ],
+      "conversion_id": 45
+    },
+    {
+      "external_name": "600V ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ VVF 2.0mm-3C",
+      "expected_code": "YF203",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "YF203",
+          "name": "Fケーブル2.0X3C",
+          "score": 0.80791682
+        },
+        {
+          "rank": 2,
+          "code": "YF202",
+          "name": "Fケーブル2.0X2C",
+          "score": 0.799772322
+        },
+        {
+          "rank": 3,
+          "code": "YF263",
+          "name": "Fケーブル2.6X3C",
+          "score": 0.791402698
+        }
+      ],
+      "conversion_id": 46
+    },
+    {
+      "external_name": "600V架橋ﾎﾟﾘ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CV 3.5附-3C",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 47
+    },
+    {
+      "external_name": "600V架橋ﾎﾟﾘ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CV 14附-3C",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 48
+    },
+    {
+      "external_name": "制御用ﾋﾞﾆﾙ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CVV 2附-2C",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 49
+    },
+    {
+      "external_name": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 14附",
+      "expected_code": "CVT22",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV14G",
+          "name": "600V IV線 14 スケア(緑)",
+          "score": 0.634805381
+        },
+        {
+          "rank": 2,
+          "code": "CV143",
+          "name": "600Vケーブル CV 14X3C",
+          "score": 0.591108382
+        },
+        {
+          "rank": 3,
+          "code": "EMIE14G",
+          "name": "EM-IE14緑",
+          "score": 0.581311643
+        }
+      ],
+      "conversion_id": 50
+    },
+    {
+      "external_name": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 22附",
+      "expected_code": "CVT22",
+      "found": true,
+      "rank": 3,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.3333333333333333,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV22G",
+          "name": "600V IV線 22 スケア(緑)",
+          "score": 0.633617282
+        },
+        {
+          "rank": 2,
+          "code": "EMIE22G",
+          "name": "EM-IE22緑",
+          "score": 0.596733153
+        },
+        {
+          "rank": 3,
+          "code": "CVT22",
+          "name": "600Vケーブル CVT22X3C",
+          "score": 0.590832293
+        }
+      ],
+      "conversion_id": 51
+    },
+    {
+      "external_name": "ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 38附",
+      "expected_code": "CVT22",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "IV38G",
+          "name": "600V IV線 38 スケア(緑)",
+          "score": 0.62006259
+        },
+        {
+          "rank": 2,
+          "code": "EMIE38G",
+          "name": "EM-IE38緑",
+          "score": 0.606853
+        },
+        {
+          "rank": 3,
+          "code": "EMIE38G",
+          "name": "EM-IE38緑",
+          "score": 0.602001369
+        }
+      ],
+      "conversion_id": 52
+    },
+    {
+      "external_name": "耐熱電線 HP 1.2mm-5P 丸形",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 53
+    },
+    {
+      "external_name": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 0.9mm-2C 丸形",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 54
+    },
+    {
+      "external_name": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 0.9mm-4C 丸形",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 55
+    },
+    {
+      "external_name": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 1.2mm-2C 丸形",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 56
+    },
+    {
+      "external_name": "警報用ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ AE 1.2mm-4C 丸形",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 57
+    },
+    {
+      "external_name": "市内ｹｰﾌﾞﾙ CCP-P 0.65mm-10P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 58
+    },
+    {
+      "external_name": "市内対ﾎﾟﾘｴﾁﾚﾝ絶縁ﾋﾞﾆﾙｼｰｽｹｰﾌﾞﾙ CPEV 1.2mm-15P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 59
+    },
+    {
+      "external_name": "ﾃﾚﾋﾞ共聴ｹｰﾌﾞﾙ 編組同軸ｹｰﾌﾞﾙ S-5C-FB",
+      "expected_code": "S5CFB",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "YS5CFB",
+          "name": "同軸ケーブル S5CーFB",
+          "score": 0.750395596
+        },
+        {
+          "rank": 2,
+          "code": "S5CFBGB",
+          "name": "同軸ケーブルS5CFB 灰 箱入り",
+          "score": 0.71078223
+        },
+        {
+          "rank": 3,
+          "code": "S5CFBB..",
+          "name": "同軸ケーブルS5C-FB黒",
+          "score": 0.689290345
+        }
+      ],
+      "conversion_id": 60
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ EBT0.5mm-4P 管内",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 61
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ CCP-P0.65mm-10P 管内",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 62
+    },
+    {
+      "external_name": "直線接続材 CPEV1.2-15P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 63
+    },
+    {
+      "external_name": "直線接続材 CVT22CV22",
+      "expected_code": "CVT22",
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "92JA2",
+          "name": "92-JA2 直線接続材  3M",
+          "score": 0.859024882
+        },
+        {
+          "rank": 2,
+          "code": "92JB1",
+          "name": "92-JB1 分岐用接続材 3M",
+          "score": 0.817076147
+        },
+        {
+          "rank": 3,
+          "code": "92JA1",
+          "name": "92-JA1 直線接続材  3M",
+          "score": 0.816227317
+        }
+      ],
+      "conversion_id": 64
+    },
+    {
+      "external_name": "直線接続材 CV3.5-3C",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 65
+    },
+    {
+      "external_name": "露出ｺﾝｾﾝﾄ 2P15Ax2 接地極付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 66
+    },
+    {
+      "external_name": "埋込ｺﾝｾﾝﾄ 3P20Ax1E付200V 新金P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 67
+    },
+    {
+      "external_name": "人感ｾﾝｻｰ 親機",
+      "expected_code": "WTK2401K",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "WTK2401K",
+          "name": "熱線センサ付自動SW親器",
+          "score": 0.631047964
+        },
+        {
+          "rank": 2,
+          "code": "WTK24818",
+          "name": "天井取付熱線センサ付自動スイッチ(親器・",
+          "score": 0.631047964
+        },
+        {
+          "rank": 3,
+          "code": "WRT3364K",
+          "name": "フル2線熱線センサ付自動SW親器広角・光",
+          "score": 0.631047964
+        }
+      ],
+      "conversion_id": 68
+    },
+    {
+      "external_name": "人感ｾﾝｻｰ 子機",
+      "expected_code": "WTK29318",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "WRT3365",
+          "name": "フル2線熱線センサ付自動SW(子器広角検",
+          "score": 0.678373694
+        },
+        {
+          "rank": 2,
+          "code": "WTK29318",
+          "name": "天井取付熱線センサ付自動スイッチ(子器・",
+          "score": 0.678373694
+        },
+        {
+          "rank": 3,
+          "code": "WTK2910K",
+          "name": "天井取付熱線センサ付自動スイッチ子器",
+          "score": 0.630845904
+        }
+      ],
+      "conversion_id": 69
+    },
+    {
+      "external_name": "人感ｾﾝｻｰ(換気連動) 子機",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 70
+    },
+    {
+      "external_name": "24時間換気扇用ｽｲｯﾁ 新金P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 71
+    },
+    {
+      "external_name": "防水ｽｲｯﾁ 1Px1",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 72
+    },
+    {
+      "external_name": "防水ｽｲｯﾁ 1Px3",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 73
+    },
+    {
+      "external_name": "防水ｺﾝｾﾝﾄ 2P15Ax2E付",
+      "expected_code": "#WK4105",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WK4105",
+          "name": "フル接地防水ダブルコンセント",
+          "score": 0.844100773
+        },
+        {
+          "rank": 2,
+          "code": "#WK4105",
+          "name": "フル接地防水ダブルコンセント",
+          "score": 0.821751
+        },
+        {
+          "rank": 3,
+          "code": "#WK4102K",
+          "name": "フル接地防水コンセント",
+          "score": 0.814126313
+        }
+      ],
+      "conversion_id": 74
+    },
+    {
+      "external_name": "防水ｺﾝｾﾝﾄ 2P15Ax1E付200V",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 75
+    },
+    {
+      "external_name": "吊下ｺﾝｾﾝﾄ(ｺｰﾄﾞﾏｰｸⅡ) 2P15Ax3E付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 76
+    },
+    {
+      "external_name": "ﾊｰﾈｽ2分岐3芯 送付き",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 77
+    },
+    {
+      "external_name": "ﾊｰﾈｽ用OAﾀｯﾌﾟ 4ヶ用3mLK",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 78
+    },
+    {
+      "external_name": "防雨入線ｶﾊﾞｰ",
+      "expected_code": "WP91319",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "WP91319",
+          "name": "防雨入線カバー",
+          "score": 0.664547443
+        },
+        {
+          "rank": 2,
+          "code": "WP91319",
+          "name": "防雨入線カバー",
+          "score": 0.664332032
+        },
+        {
+          "rank": 3,
+          "code": "WP91319",
+          "name": "防雨入線カバー",
+          "score": 0.664318562
+        }
+      ],
+      "conversion_id": 79
+    },
+    {
+      "external_name": "AS切替ｽｲｯﾁ 新金P",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 80
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px1",
+      "expected_code": "#WN7501",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WN5001",
+          "name": "フルカラー埋込スイッチB",
+          "score": 0.755572796
+        },
+        {
+          "rank": 2,
+          "code": "#WN7501",
+          "name": "フルカラー新金属プレート1コ用",
+          "score": 0.755572796
+        },
+        {
+          "rank": 3,
+          "code": "#WN3700",
+          "name": "フルカラー取付枠",
+          "score": 0.755572796
+        }
+      ],
+      "conversion_id": 81
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px1､PLx1",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 82
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px2",
+      "expected_code": "#WN7502",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WN5001",
+          "name": "フルカラー埋込スイッチB",
+          "score": 0.756688654
+        },
+        {
+          "rank": 2,
+          "code": "#WN7502",
+          "name": "フルカラー新金属プレート2コ用",
+          "score": 0.756688654
+        },
+        {
+          "rank": 3,
+          "code": "#WN3700",
+          "name": "フルカラー取付枠",
+          "score": 0.756688654
+        }
+      ],
+      "conversion_id": 83
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 1Px3",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 84
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 3Wx1",
+      "expected_code": "#WN3700",
+      "found": true,
+      "rank": 2,
+      "hit_at_1": false,
+      "hit_at_10": true,
+      "reciprocal_rank": 0.5,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WN5002",
+          "name": "フルカラー埋込スイッチC",
+          "score": 0.796830237
+        },
+        {
+          "rank": 2,
+          "code": "#WN3700",
+          "name": "フルカラー取付枠",
+          "score": 0.796830237
+        },
+        {
+          "rank": 3,
+          "code": "#WN7501",
+          "name": "フルカラー新金属プレート1コ用",
+          "score": 0.796830237
+        }
+      ],
+      "conversion_id": 85
+    },
+    {
+      "external_name": "埋込ｽｲｯﾁ 新金属ﾌﾟﾚｰﾄ 3Wx1､LPx1",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 86
+    },
+    {
+      "external_name": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax1 ｱｰｽﾀｰﾐﾅﾙ付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 87
+    },
+    {
+      "external_name": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax1 接地極付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 88
+    },
+    {
+      "external_name": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax2 ｱｰｽﾀｰﾐﾅﾙ付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 89
+    },
+    {
+      "external_name": "埋込ｺﾝｾﾝﾄ 新金属ﾌﾟﾚｰﾄ 2P15Ax2 接地極付",
+      "expected_code": "#WN1512K",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WN1512K",
+          "name": "フルカラー接地ダブルコンセント",
+          "score": 0.821973205
+        },
+        {
+          "rank": 2,
+          "code": "#WN7503",
+          "name": "フルカラー新金属プレート3コ用",
+          "score": 0.821962118
+        },
+        {
+          "rank": 3,
+          "code": "#WN11329",
+          "name": "フルカラーアースターミナル付接地ダブコン",
+          "score": 0.774027884
+        }
+      ],
+      "conversion_id": 90
+    },
+    {
+      "external_name": "埋込防水ｽｲｯﾁ 1P(WP)x1",
+      "expected_code": "#WS60219H",
+      "found": true,
+      "rank": 1,
+      "hit_at_1": true,
+      "hit_at_10": true,
+      "reciprocal_rank": 1.0,
+      "error": null,
+      "num_candidates": 3,
+      "top_3_candidates": [
+        {
+          "rank": 1,
+          "code": "#WS60219H",
+          "name": "防水埋込スイッチB(片切)ライトグレー",
+          "score": 0.814053059
+        },
+        {
+          "rank": 2,
+          "code": "WS60219H",
+          "name": "防水埋込スイッチB(片切)ライトグレー",
+          "score": 0.773244381
+        },
+        {
+          "rank": 3,
+          "code": "#WS60219H",
+          "name": "防水埋込スイッチB(片切)ライトグレー",
+          "score": 0.699528575
+        }
+      ],
+      "conversion_id": 91
+    },
+    {
+      "external_name": "引留金具-腕金 75x75x700",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 92
+    },
+    {
+      "external_name": "ﾒｯｾﾝｼﾞｬｰﾜｲﾔｰ 22mm2",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 93
+    },
+    {
+      "external_name": "埋設標識ｼｰﾄ 150×50 2倍",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 94
+    },
+    {
+      "external_name": "接地極埋設表示板 金属製",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 95
+    },
+    {
+      "external_name": "ｹｰﾌﾞﾙ埋設標 ｺﾝｸﾘ製",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 96
+    },
+    {
+      "external_name": "H.H_H1-6重耐蓋共 600x600x600 R8K-60",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 97
+    },
+    {
+      "external_name": "1Q 盤 類(標準)",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 98
+    },
+    {
+      "external_name": "動力盤 P-K-AC",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 99
+    },
+    {
+      "external_name": "動力盤 P-K",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 100
+    },
+    {
+      "external_name": "電灯盤 L-K",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 101
+    },
+    {
+      "external_name": "電灯盤 L-T屋外防水",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 102
+    },
+    {
+      "external_name": "低圧動力盤 No.1 改修",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 103
+    },
+    {
+      "external_name": "分岐盤 既設東5 改修",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 104
+    },
+    {
+      "external_name": "2H 照明器具(標準)",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 105
+    },
+    {
+      "external_name": "照明器具 A",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 106
+    },
+    {
+      "external_name": "照明器具 B",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 107
+    },
+    {
+      "external_name": "照明器具 C",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 108
+    },
+    {
+      "external_name": "照明器具 D",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 109
+    },
+    {
+      "external_name": "照明器具 E",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 110
+    },
+    {
+      "external_name": "照明器具 F",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 111
+    },
+    {
+      "external_name": "照明器具 G",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 112
+    },
+    {
+      "external_name": "照明器具 H",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 113
+    },
+    {
+      "external_name": "照明器具 I",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 114
+    },
+    {
+      "external_name": "照明器具 L",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 115
+    },
+    {
+      "external_name": "誘導標識 a",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 116
+    },
+    {
+      "external_name": "誘導標識 b",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 117
+    },
+    {
+      "external_name": "誘導標識 c",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 118
+    },
+    {
+      "external_name": "工場扇 450φ",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 119
+    },
+    {
+      "external_name": "手元開閉器 ELCB 2P20A",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 120
+    },
+    {
+      "external_name": "手元開閉器 ELCB 3P100A",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 121
+    },
+    {
+      "external_name": "手元開閉器 ELCB 3P100A取外 再取付",
+      "expected_code": null,
+      "found": false,
+      "rank": null,
+      "hit_at_1": false,
+      "hit_at_10": false,
+      "reciprocal_rank": 0.0,
+      "error": "No expected code resolved",
+      "num_candidates": 3,
+      "conversion_id": 122
+    }
+  ]
+}

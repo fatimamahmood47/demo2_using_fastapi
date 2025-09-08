@@ -1,0 +1,8 @@
+external_name,expected_code,found_in_results,actual_rank,num_candidates,error,top1_code,top1_name,top1_score,top2_code,top2_name,top2_score,top3_code,top3_name,top3_score
+ﾈｼﾞﾅｼ電線管 EP25mm,#EP25,False,,3,,DW125K,ねじつき薄鋼電線管 C25,0.823985,DW825K,ねじなし電線管 E25,0.802542806,DW825K,ねじなし電線管 E25,0.801029265
+600Vﾋﾞﾆﾙ絶縁電線 IV 2附,IV14,False,,3,,IV55G,600V IV線 5.5 スケア(緑),0.823763251,IV55G,600V IV線 5.5 スケア(緑),0.818969667,IV55G,600V IV線 5.5 スケア(緑),0.807855666
+600Vﾋﾞﾆﾙ絶縁電線 IV 8附,IV14,False,,3,,IV8G,600V IV線 8 スケア(緑),0.884853601,IV8G,600V IV線 8 スケア(緑),0.884828508,IV8G,600V IV線 8 スケア(緑),0.879272699
+600Vﾋﾞﾆﾙ絶縁電線 IV 14附,IV14,False,,3,,IV14G,600V IV線 14 スケア(緑),0.892966568,IV14G,600V IV線 14 スケア(緑),0.888948083,IV14G,600V IV線 14 スケア(緑),0.888885617
+ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 14附,CVT22,False,,3,,IV14G,600V IV線 14 スケア(緑),0.634805381,CV143,600Vケーブル CV 14X3C,0.591108382,EMIE14G,EM-IE14緑,0.581311643
+ﾄﾘﾌﾟﾚｯｸｽ形電力ｹｰﾌﾞﾙ 600V CV-T 38附,CVT22,False,,3,,IV38G,600V IV線 38 スケア(緑),0.62006259,EMIE38G,EM-IE38緑,0.606853,EMIE38G,EM-IE38緑,0.602001369
+直線接続材 CVT22CV22,CVT22,False,,3,,92JA2,92-JA2 直線接続材  3M,0.859024882,92JB1,92-JB1 分岐用接続材 3M,0.817076147,92JA1,92-JA1 直線接続材  3M,0.816227317
